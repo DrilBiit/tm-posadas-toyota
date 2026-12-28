@@ -1,0 +1,1808 @@
+==========================================================================================
+RELEVAMIENTO COMPLETO Y MAPA DE CONTENIDOS — TM S.A. (TOYOTA MISIONES)
+Sitio analizado: https://tmsa.com.ar/ (+ subdominio https://estore.tmsa.com.ar/)
+Fecha de relevamiento: 27/12/2026
+Propósito: Base completa de rutas, secciones, productos, textos, formularios y enlaces
+           para implementar la reversión / rediseño de la web oficial de TM S.A.
+==========================================================================================
+
+==========================================================================================
+1. DATOS OFICIALES E IDENTIDAD DEL CONCESIONARIO
+==========================================================================================
+Razón Social / Marca: TM S.A. — Concesionario Oficial TOYOTA para la provincia de Misiones
+Grupo Empresarial: Grupo Metropol
+Sitio Web Oficial: https://tmsa.com.ar/
+Tienda Online (E-Store): https://estore.tmsa.com.ar/
+Teléfono General (0810): 0810-555-8672 (TMSA) -> tel:08105558672
+WhatsApp Oficial: +54 376 439-8672 (https://wa.me/543764398672)
+Email Institucional: info@tmsa.com.ar
+Sucursales:
+  1) Posadas (Casa Central): Av. Uruguay Nº 5550 - C.P. 3300, Posadas, Misiones.
+  2) Eldorado: Av. San Martín (E) Nº 2554 Km 10 - C.P. 3380, Eldorado, Misiones.
+Redes Sociales Oficiales:
+  - Instagram: https://www.instagram.com/toyota.misiones/
+  - Facebook: https://www.facebook.com/TMs.a.Concesionario/
+Certificaciones Oficiales (PDFs en Footer):
+  - ISO 9001: https://tmsa.com.ar/2022/wp-content/uploads/2023/09/ISO-9001-C616052-0-es-ES-20230918-20230918055324.pdf
+  - ISO 14001: https://tmsa.com.ar/2022/wp-content/uploads/2023/09/ISO-14001-C616051-0-es-ES-20230918-20230918055244.pdf
+Tecnología actual del sitio: WordPress + Tema Flatsome + WooCommerce + All in One SEO
+
+==========================================================================================
+2. ARQUITECTURA DE NAVEGACIÓN GLOBAL (HEADER, TOP BAR Y FOOTER)
+==========================================================================================
+--- 2.1. TOP BAR (BARRA SUPERIOR) ---
+  Posadas: 0810-555-8672 (TMSA) | Eldorado: 0810-555-8672 (TMSA) | info@tmsa.com.ar
+
+--- 2.2. MENÚ PRINCIPAL DE NAVEGACIÓN (HEADER) ---
+  • Modelos (menú desplegable)
+    - Corolla -> https://tmsa.com.ar/product/corolla/
+    - Corolla Hybrid -> https://tmsa.com.ar/product/corolla-hybrid/
+    - Corolla Cross -> https://tmsa.com.ar/product/corolla-cross/
+    - Prius -> https://tmsa.com.ar/?post_type=product&p=325
+    - Yaris Hatchback -> https://tmsa.com.ar/product/yaris-hatchback/
+    - Yaris Cross -> https://tmsa.com.ar/product/yaris-cross/
+    - Camry -> https://tmsa.com.ar/?post_type=product&p=696
+    - Hilux -> https://tmsa.com.ar/product/hilux/
+    - Hilux GR Sport -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - SW4 -> https://tmsa.com.ar/product/sw4/
+    - RAV4 -> https://tmsa.com.ar/product/rav4/
+    - C-HR Híbrida -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - Land Cruiser Prado -> https://tmsa.com.ar/product/land-cruiser-prado/
+  • Compra (menú desplegable)
+    - E-Toyota -> https://e.toyota.com.ar/inventory
+    - Ventas Especiales -> https://tmsa.com.ar/ventas-especiales/
+    - Usados (menú desplegable)
+      - Usados Toyota -> https://tmsa.com.ar/product-category/usados-toyota/
+      - Usados Certificados -> https://tmsa.com.ar/product-category/usados-certificados/
+      - Usados Multimarca -> https://tmsa.com.ar/product-category/usados-multimarca/
+      - Opciones de Financiación (menú desplegable)
+        - Toyota Plan -> https://tmsa.com.ar/toyota-plan/
+        - Toyota Compañía Financiera -> https://www.toyotacfa.com.ar/
+        - Toyota Brokers -> https://www.toyotabroker.com.ar/index.php
+        - Ciclo Toyota -> https://tmsa.com.ar/ciclo-toyota/
+  • Alquilá (menú desplegable)
+    - Kinto Share: car sharing -> https://www.kinto-mobility.com.ar/share
+    - Kinto One Fleet: gestión de flota -> https://www.kinto-mobility.com.ar/one-fleet
+    - Kinto One Personal: Suscripción flexible -> https://www.kinto-mobility.com.ar/one-personal
+    - Contactanos – WhatsApp  (opción 6) -> https://wa.me/543764398672?text=Hola,%20quisiera%20consultar%20por%20el%20alquiler%20de%20un%20Toyota
+  • Mi Toyota (menú desplegable)
+    - Servicios (menú desplegable)
+      - Llamado a Revisión Técnica -> https://www.toyota.com.ar/mi-toyota/llamado-a-revision-tecnica
+      - Garantía Toyota -> https://tmsa.com.ar/garantia-toyota/
+      - Turnos -> https://tmsa.com.ar/posventa/
+    - E-commerce (menú desplegable)
+      - E-store -> https://estore.tmsa.com.ar
+    - Experiencias y Beneficios (menú desplegable)
+      - Club Toyota -> https://www.clubtoyota.com.ar/
+  • Nosotros (menú desplegable)
+    - Quienes Somos -> https://tmsa.com.ar/nosotros/
+    - Informe de Sustentabilidad -> https://tmsa.com.ar/informe-de-sustentabilidad/
+    - Trabaja con Nosotros -> https://grupometropol.pandape.computrabajo.com/
+    - Contacto -> https://tmsa.com.ar/contacto/
+    - Consultas y Reclamos -> https://tmsa.com.ar/consultas-y-reclamos/
+
+--- 2.3. PIE DE PÁGINA (FOOTER) ---
+Textos:
+  Toyota Misiones
+  TM S.A. - Concesionario Oficial TOYOTA para la provincia de Misiones
+  Posadas
+  :
+  Av. Uruguay Nº 5550 - C.P. 3300
+  Tel. 0810-555-8672(TMSA)
+  Eldorado
+  :
+  Av. San Martin (E) 2554 Km 10 - C.P. 3380
+  Tel. 0810-555-8672(TMSA)
+  info@tmsa.com.ar
+  Certificaciones
+  Copyright 2026 ©
+  TM S.A.
+Enlaces del Footer:
+  - Av. Uruguay Nº 5550 - C.P. 3300 -> /contacto/
+  - Av. San Martin (E) 2554 Km 10 - C.P. 3380 -> /contacto/
+  - (ícono / insignia) -> https://www.facebook.com/TMs.a.Concesionario/
+  - (ícono / insignia) -> https://www.instagram.com/toyota.misiones/
+  - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+  - (ícono / insignia) -> https://tmsa.com.ar/2022/wp-content/uploads/2023/09/ISO-9001-C616052-0-es-ES-20230918-20230918055324.pdf
+  - (ícono / insignia) -> https://tmsa.com.ar/2022/wp-content/uploads/2023/09/ISO-14001-C616051-0-es-ES-20230918-20230918055244.pdf
+
+==========================================================================================
+3. MAPA COMPLETO DE RUTAS (TODAS LAS URLs DEL SITIO)
+==========================================================================================
+A) PÁGINAS PRINCIPALES, COMERCIALES E INSTITUCIONALES:
+  - https://tmsa.com.ar/  (TMSA - Toyota Misiones - Inicio)
+  - https://tmsa.com.ar/posventa/  (Toyota Posventa - TMSA)
+  - https://tmsa.com.ar/toyota-plan/  (Toyota Plan - TMSA)
+  - https://tmsa.com.ar/ventas-especiales/  (Ventas Especiales - TMSA)
+  - https://tmsa.com.ar/ventas-especiales-2/  (Ventas Especiales - TMSA)
+  - https://tmsa.com.ar/ciclo-toyota/  (Ciclo Toyota - TMSA)
+  - https://tmsa.com.ar/alquiler-toyota-kinto/  (Alquiler – Toyota Kinto - TMSA)
+  - https://tmsa.com.ar/garantia-toyota/  (Garantía Toyota - TMSA)
+  - https://tmsa.com.ar/test-drive/  (Test Drive - TMSA)
+  - https://tmsa.com.ar/usados-toyota-tm/  (Usados TM - TMSA)
+  - https://tmsa.com.ar/usados-toyota-tm/page/2/  (Usados TM - TMSA - Page 2)
+  - https://tmsa.com.ar/nosotros/  (Nosotros - TMSA)
+  - https://tmsa.com.ar/politica-de-gestion-integrada/  (Política de Gestión Integrada - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad/  (Informe de Sustentabilidad - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad-2025/  (Informe de Sustentabilidad 2025 - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad-2024/  (Informe de Sustentabilidad 2024 - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad-2023/  (Informe de Sustentabilidad 2023 - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad-2022/  (Informe de Sustentabilidad 2022 - TMSA)
+  - https://tmsa.com.ar/informe-de-sustentabilidad-2021/  (Informe de Sustentabilidad 2021 - TMSA)
+  - https://tmsa.com.ar/contacto/  (Contacto - TMSA)
+  - https://tmsa.com.ar/consultas-y-reclamos/  (Consultas y Reclamos - TMSA)
+  - https://tmsa.com.ar/bases-y-condiciones-del-sorteo-mochila-toyota-collection/  (Bases y Condiciones del Sorteo “MOCHILA TOYOTA COLLECTION” - TMSA)
+  - https://tmsa.com.ar/instagram-feed/  (Instagram feed - TMSA)
+  - https://tmsa.com.ar/track-order/  (Track your order - TMSA)
+
+B) CATEGORÍAS DE VEHÍCULOS:
+  - https://tmsa.com.ar/product-category/0-km/  (0 KM - TMSA)
+  - https://tmsa.com.ar/product-category/usados-toyota/  (Usados Toyota - TMSA)
+  - https://tmsa.com.ar/product-category/usados-certificados/  (Usados Certificados - TMSA)
+  - https://tmsa.com.ar/product-category/usados-multimarca/  (Usados Multimarca - TMSA)
+
+C) CATÁLOGO VEHÍCULOS 0 KM (12 MODELOS):
+  - https://tmsa.com.ar/product/hilux/  (Hilux - TMSA)
+  - https://tmsa.com.ar/product/hilux-gr-sport/  (Hilux GR Sport - TMSA)
+  - https://tmsa.com.ar/product/sw4/  (SW4 - TMSA)
+  - https://tmsa.com.ar/product/corolla/  (Corolla - TMSA)
+  - https://tmsa.com.ar/product/corolla-hybrid/  (Corolla Hybrid - TMSA)
+  - https://tmsa.com.ar/product/corolla-cross/  (Corolla Cross - TMSA)
+  - https://tmsa.com.ar/product/yaris-hatchback/  (Yaris Hatchback - TMSA)
+  - https://tmsa.com.ar/product/yaris-cross/  (Yaris Cross - TMSA)
+  - https://tmsa.com.ar/product/rav4/  (RAV4 - TMSA)
+  - https://tmsa.com.ar/product/c-hr-hibrida/  (C-HR Híbrida - TMSA)
+  - https://tmsa.com.ar/product/land-cruiser-prado/  (Land Cruiser Prado - TMSA)
+  - https://tmsa.com.ar/product/hiace/  (Hiace - TMSA)
+
+D) CATÁLOGO USADOS MULTIMARCA (4 FICHAS INDIVIDUALES):
+  - https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/  (FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km - TMSA)
+  - https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/  (PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km - TMSA)
+  - https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/  (RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km - TMSA)
+  - https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/  (RENAULT NUEVO SANDERO RS | 2018 | 93.800 km - TMSA)
+
+E) SUBDOMINIO Y PORTALES EXTERNOS INTEGRADOS:
+  - E-Store TM S.A.: https://estore.tmsa.com.ar/
+  - E-Toyota (Inventario online): https://e.toyota.com.ar/inventory
+  - Kinto Mobility Argentina: https://www.kinto-mobility.com.ar/ (/share, /one-fleet, /one-personal)
+  - Toyota Compañía Financiera (TCFA): https://www.toyotacfa.com.ar/
+  - Toyota Brokers (Seguros): https://www.toyotabroker.com.ar/index.php
+  - Club Toyota: https://www.clubtoyota.com.ar/
+  - Mi Toyota (Conectado / Garantía / Revisión Técnica): https://www.toyota.com.ar/mi-toyota/
+  - Trabajá con Nosotros (Grupo Metropol / Computrabajo): https://grupometropol.pandape.computrabajo.com/
+
+F) OBSERVACIONES TÉCNICAS (ENLACES ROTOS Y CONTENIDO RESIDUAL — NO MIGRAR):
+  - Enlaces rotos (HTTP 404) presentes en el menú "Modelos" actual:
+      * Prius -> https://tmsa.com.ar/?post_type=product&p=325 (404)
+      * Camry -> https://tmsa.com.ar/?post_type=product&p=696 (404)
+  - Páginas residuales de demo del tema WordPress Flatsome (NO pertenecen a Toyota):
+      * /featured_item_category/design/, /featured_item_category/lookbook/, y /featured_item/*
+  - Página duplicada: /ventas-especiales-2/ (versión alternativa sin formulario de /ventas-especiales/)
+  - Página WooCommerce genérica sin uso aparente: /track-order/
+
+==========================================================================================
+4. CONTENIDO COMPLETO — PÁGINA DE INICIO (HOME)
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): TMSA - Toyota Misiones - Inicio
+META DESCRIPCIÓN: Somos Toyota Misiones, somos parte de Grupo Metropol. Buscamos desarrollar negocios que trasciendan en el tiempo para promover el crecimiento de la empresa y de las personas.
+CONTENIDO DE LA PÁGINA:
+  CONOCÉ MÁS
+  [H4] ¡Llegó Toyota 10!
+  Nuevo programa de garantía hasta 10 años o 200.000 km para que manejes con mayor tranquilidad.
+  CONOCÉ MÁS
+  [H2] Nuevo Plan Flex
+  CONOCÉ MÁS
+  [H4] Alquilá el modelo que querés estés donde estés
+  CONOCÉ MÁS
+  AGENDÁ UN TURNO
+  [H4] ¡Llegó Toyota 10!
+  Nuevo programa de garantía hasta 10 años o 200.000 km para que manejes con mayor tranquilidad.
+  CONOCÉ MÁS
+  [H2] Nuevo Plan Flex
+  CONOCÉ MÁS
+  [H4] Alquilá el modelo que querés estés donde estés
+  CONOCÉ MÁS
+  AGENDÁ UN TURNO
+  [H1] Modelos
+  C-HR Híbrida
+  Corolla
+  Corolla Cross
+  Corolla Hybrid
+  Hiace
+  Hilux
+  Hilux GR Sport
+  Land Cruiser Prado
+  RAV4
+  SW4
+  Yaris Cross
+  Yaris Hatchback
+  [H1] Toyota respalda sus vehículos con algo más que palabras.
+  Somos los primeros en confiar en nuestros vehículos, por eso ofrecemos la mejor garantía para asegurar que la experiencia de uso sea única. Nuestros vehículos Toyota cero kilómetro comercializados y entregados a partir del 1 de septiembre de 2018, gozan de una garantía sobre el vehículo por 5 años o 150.000 km (lo que ocurra primero).
+  Nuestros vehículos híbridos cuentan con una garantía de 8 años o 160.000km sobre los componentes del sistema: batería híbrida, inversor-convertidor y unidad electrónica de control.
+  Conocé más sobre nuestra garantía aquí
+  [H2] Nuestra Empresa
+  Somos Toyota Misiones, somos parte de Grupo Metropol. Buscamos desarrollar negocios que trasciendan en el tiempo para promover el crecimiento de la empresa y de las personas.
+  Iniciamos este desafío en 1993 en Posadas. Basados en el respeto y la práctica de nuestros Pilares y Valores pudimos sostener el crecimiento que buscábamos en la provincia sumando una oficina más en Eldorado (2008). Sabemos que la movilidad de la personas está cambiando. Por eso nos enfocamos en brindar un servicio integral en todas las gamas y modelos Toyota.
+  Sobre TM
+  [H1] Nuestros Usados
+  Usados Multimarca
+  FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km
+  $ 20,000,000.00 Precio Sin Impuestos Nacionales: $ 16,528,925.62
+  Vista rápida
+  Usados Multimarca
+  RENAULT NUEVO SANDERO RS | 2018 | 93.800 km
+  $ 19,100,000.00 Precio Sin Impuestos Nacionales: $ 15,785,123.97
+  Vista rápida
+  Oferta
+  Usados Multimarca
+  PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km
+  $ 17,000,000.00 El precio original era: $17,000,000.00. $ 15,800,000.00 El precio actual es: $15,800,000.00. Precio Sin Impuestos Nacionales: $ 13,057,851.24
+  Vista rápida
+  Oferta
+  Usados Multimarca
+  RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km
+  $ 19,800,000.00 El precio original era: $19,800,000.00. $ 18,900,000.00 El precio actual es: $18,900,000.00. Precio Sin Impuestos Nacionales: $ 15,619,834.71
+  Vista rápida
+  [H2] Tenemos un Toyota para vos
+  Atención personalizada, asesoramiento con expertos y el mejor servicio postventa para que vivas tu experiencia Toyota
+  ¡Contactanos!
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (42) ---
+    - (sin texto / ícono) -> https://tmsa.com.ar/posventa/
+    - (sin texto / ícono) -> https://tmsa.com.ar/informe-de-sustentabilidad-2024/
+    - CONOCÉ MÁS -> https://www.toyota.com.ar/mi-toyota/garantia
+    - CONOCÉ MÁS -> https://www.toyota.com.ar/mi-toyota/conectado
+    - CONOCÉ MÁS -> https://tmsa.com.ar/toyota-plan/
+    - CONOCÉ MÁS -> https://www.kinto-mobility.com.ar/
+    - AGENDÁ UN TURNO -> https://tmsa.com.ar/garantia-toyota/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - C-HR Híbrida -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla/
+    - Corolla -> https://tmsa.com.ar/product/corolla/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-cross/
+    - Corolla Cross -> https://tmsa.com.ar/product/corolla-cross/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-hybrid/
+    - Corolla Hybrid -> https://tmsa.com.ar/product/corolla-hybrid/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hiace/
+    - Hiace -> https://tmsa.com.ar/product/hiace/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux/
+    - Hilux -> https://tmsa.com.ar/product/hilux/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - Hilux GR Sport -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - Land Cruiser Prado -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/rav4/
+    - RAV4 -> https://tmsa.com.ar/product/rav4/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/sw4/
+    - SW4 -> https://tmsa.com.ar/product/sw4/
+    - [Imagen: Yaris Cross] -> https://tmsa.com.ar/product/yaris-cross/
+    - Yaris Cross -> https://tmsa.com.ar/product/yaris-cross/
+    - [Imagen: Yaris Hatchback] -> https://tmsa.com.ar/product/yaris-hatchback/
+    - Yaris Hatchback -> https://tmsa.com.ar/product/yaris-hatchback/
+    - Conocé más sobre nuestra garantía aquí -> https://tmsa.com.ar/garantia-toyota
+    - Sobre TM -> https://tmsa.com.ar/nosotros/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - RENAULT NUEVO SANDERO RS | 2018 | 93.800 km -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - ¡Contactanos! -> https://tmsa.com.ar/contacto/
+
+==========================================================================================
+5. CONTENIDO COMPLETO — SUBPÁGINAS COMERCIALES, SERVICIOS E INSTITUCIONALES
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/posventa/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Toyota Posventa - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H2] Descarga Toyota App
+  Disponible en:
+    - Google Play Store
+    - App Store
+  [H3] Service y Reparaciones
+  [H3] Repuestos y Accesorios
+  [H2] Posadas
+  Abierto de lunes a sábado Horarios de corrido: Lunes a viernes de 8:00 a 18:00hs Sábados de 8:00 a 12:00hs
+  Atención por Whatsapp
+  [H2] Eldorado
+  Abierto de lunes a sábado Horarios de corrido: Lunes a viernes de 8:00 a 18:00 hs Sábados de 8:00 a 12:00hs
+  Atención por Whatsapp
+  --- FORMULARIOS DETECTADOS (2) ---
+  Formulario #1 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Telefono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #2 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Telefono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (3) ---
+    - (sin texto / ícono) -> https://apps.apple.com/ar/app/toyota-latam/id1597365457
+    - (sin texto / ícono) -> https://play.google.com/store/apps/details?id=com.toyotaargentina.oneapp&hl=es_AR&pli=1
+    - Atención por Whatsapp -> https://wa.link/t5wlpv
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/toyota-plan/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Toyota Plan - TMSA
+META DESCRIPCIÓN: Acceda a toda la información sobre Toyota Plan para obtener tu próximo Toyota.
+CONTENIDO DE LA PÁGINA:
+  [H1] Toyota Plan
+  [H1] YARIS XS CVT 5 PUERTAS
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 305.097 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] COROLLA 2.0 XLI CVT
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 494.777 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] COROLLA CROSS XLI 2.0 CVT
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 582.729 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] NUEVA HILUX 4X2 D/C DX M/T
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 450.955 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] NUEVA HILUX 4X4 D/C DX A/T
+  [H2] Plan 100%
+  CUOTA 1
+  $ 586.218 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] YARIS CROSS XLI 1.5 CVT FLEX
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 352.540 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] HIACE FURGÓN L2 H2 2.8 TDI 6AT 3A 5P
+  [H2] Plan 100%
+  CUOTA 1
+  $ 691.916 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] YARIS XS CVT 5P FLEX
+  [H2] Plan 100%
+  CUOTA 1
+  $ 341.742 Suscripción Online
+  [H2] Contáctanos para más información:
+  [H1] YARIS CROSS XEI HEV 1.5 ECVT FLEX
+  [H2] Plan 70/30
+  CUOTA 1
+  $ 410.930 Suscripción Online
+  [H2] Contáctanos para más información:
+  --- FORMULARIOS DETECTADOS (9) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #2 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #3 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #4 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #5 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #6 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #7 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #8 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  Formulario #9 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (27) ---
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=9
+    - $ 305.097 -> https://suscripcion.toyotaplan.com.ar/?external=30c9657e2cc6c4c2f33a23cbf1c56235914b318783f1748c77839d8c07dcdc8c
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=30c9657e2cc6c4c2f33a23cbf1c56235914b318783f1748c77839d8c07dcdc8c
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=10
+    - $ 494.777 -> https://suscripcion.toyotaplan.com.ar/?external=a170e25c6affbe03e9bf5c4802ed70241f8e8769d4c53d5f7bf65fd6beb63ddb
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=a170e25c6affbe03e9bf5c4802ed70241f8e8769d4c53d5f7bf65fd6beb63ddb
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=11
+    - $ 582.729 -> https://suscripcion.toyotaplan.com.ar/?external=159fd4866c42cc4dde750b5b8fea211eeaee86d71599c89836a14ae8b28ad938
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=159fd4866c42cc4dde750b5b8fea211eeaee86d71599c89836a14ae8b28ad938
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=12
+    - $ 450.955 -> https://suscripcion.toyotaplan.com.ar/?external=1cd951396f7da0116f7adaaf31ecc12463ae272707cd858db18d0e30a4efbd81
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=1cd951396f7da0116f7adaaf31ecc12463ae272707cd858db18d0e30a4efbd81
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=13
+    - $ 586.218 -> https://suscripcion.toyotaplan.com.ar/?external=e3778baa923483613e29f8bd52d906391563b0e192239b27942f0c468853808e
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=e3778baa923483613e29f8bd52d906391563b0e192239b27942f0c468853808e
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=14
+    - $ 352.540 -> https://suscripcion.toyotaplan.com.ar/?external=1e633c0bd87e6910192a8bf76b921d60d04d8b2cddab4949a72275a76a8bad5d
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=1e633c0bd87e6910192a8bf76b921d60d04d8b2cddab4949a72275a76a8bad5d
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=15
+    - $ 691.916 -> https://suscripcion.toyotaplan.com.ar/?external=784ff3a00eceda216936dfa9ca752dea5681c63f383c58bc8ceaafece78bec96
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=784ff3a00eceda216936dfa9ca752dea5681c63f383c58bc8ceaafece78bec96
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=16
+    - $ 341.742 -> https://suscripcion.toyotaplan.com.ar/?external=79d1d3baace7cfcfab5f735afdd24fdad5c0de57c5f0d2d782932b52384b6b1e
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=79d1d3baace7cfcfab5f735afdd24fdad5c0de57c5f0d2d782932b52384b6b1e
+    - (sin texto / ícono) -> https://tmsa.com.ar/plan/plan_imagen_nueva.php?idx=20
+    - $ 410.930 -> https://suscripcion.toyotaplan.com.ar/?external=dd1b26da7eb712a92d664697b34ffc70247add7c35783410a119d0695b72d521
+    - Suscripción Online -> https://suscripcion.toyotaplan.com.ar/?external=dd1b26da7eb712a92d664697b34ffc70247add7c35783410a119d0695b72d521
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/ventas-especiales/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Ventas Especiales - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Ventas Especiales
+  [H1] IMPULSAMOS IDEAS, PROYECTOS Y SOLUCIONES
+  [H1] Queremos ayudarte a que avances sin que nada te detenga.
+  Queremos ser parte del motor que te mueve. Queremos adaptarnos a los cambios con vos y también apoyarte en todos tus proyectos.
+  [H4] Venta de Flota de Unidades
+  El Programa esta diseñado para otorgarle a tu empresa el beneficio de acceder a una serie de descuentos especiales en la adquisición de vehículos de la Marca, planes de financiación y leasing desarrollados por Toyota Compañía Financiera y descuentos en servicios de mantenimiento
+  [H4] Diplomáticos
+  Si reunís los requisitos de acreditación de funciones según la ley 19.486 / decreto 1972, podrás adquirir vehículos de producción nacional con el beneficio de estar exentos de IVA.
+  [H4] Personas con discapacidad
+  Toyota promueve una opción para personas con capacidades diferentes ofreciendo un descuento especial sobre el precio de lista en vehículos modelo Corolla, Yaris y Etios.
+  [H2] CONTACTANOS!
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=motivo | tipo=select | opciones=[Venta de Flota, Diplomáticos, Personas con Discapacidad]
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * Placeholder: "Por favor envíe su mensaje" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/ventas-especiales-2/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Ventas Especiales - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Ventas Especiales
+  [H1] IMPULSAMOS IDEAS, PROYECTOS Y SOLUCIONES
+  [H1] Queremos ayudarte a que avances sin que nada te detenga.
+  Queremos ser parte del motor que te mueve. Queremos adaptarnos a los cambios con vos y también apoyarte en todos tus proyectos.
+  [H4] Venta de Flota de Unidades
+  El Programa esta diseñado para otorgarle a tu empresa el beneficio de acceder a una serie de descuentos especiales en la adquisición de vehículos de la Marca, planes de financiación y leasing desarrollados por Toyota Compañía Financiera y descuentos en servicios de mantenimiento
+  [H4] Diplomáticos
+  Si reunís los requisitos de acreditación de funciones según la ley 19.486 / decreto 1972, podrás adquirir vehículos de producción nacional con el beneficio de estar exentos de IVA.
+  [H4] Personas con discapacidad
+  Toyota promueve una opción para personas con capacidades diferentes ofreciendo un descuento especial sobre el precio de lista en vehículos modelo Corolla, Yaris y Etios.
+  [H2] CONTACTANOS!
+  Error: Formulario de contacto no encontrado.
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/ciclo-toyota/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Ciclo Toyota - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Ciclo Toyota
+  [H3] Un Toyota Nuevo cada 3 años
+  (Sujeto a aprobación crediticia)
+  [H4] 1. TOYOTA 0 KM
+  Renová tu Toyota cada 3 años con financiación accesible
+  [H4] 2. CUOTAS BAJAS
+  Cuotas fijas en pesos calculadas por debajo de la inflación proyectada
+  [H4] 3. RE-COMPRA GARANTIZADA
+  Toyota a través de su red de concesionarios, te garantiza la compra de tu Toyota usado a un precio de mercado muy conveniente.
+  [H2] CONTACTANOS!
+  [H2] Financiación
+  Para recibir información sobre Financiación Toyota debe marcar la opción 5 del Menú.
+  Contáctenos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (1) ---
+    - Contáctenos -> tel:+543764446200
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/alquiler-toyota-kinto/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Alquiler – Toyota Kinto - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] KINTO
+  Soluciones de movilidad integrales e inteligentes
+  [H2] 0800-888-MOBI
+  Conocé más sobre KINTO
+  Todo el mundo debería tener libertad de movimiento.
+  Con unas ciudades cada vez más congestionadas y unas vidas cada vez más conectadas, necesitamos una nueva forma para ir de A hasta B. Una solución que sea ingeniosa, fácil de usar y respetuosa con el medio ambiente, siempre que tengas que desplazarte, estés donde estés.
+  El origen de KINTO se remonta a la palabra Kinto-un –en japonés, ‘nube voladora’–, un servicio que aparece rápidamente y que, independientemente de dónde estés o la hora que sea, te lleva a donde quieras ir.
+  HAY UN KINTO PARA CADA PERSONA
+  En el futuro, queremos que todos tus desplazamientos te parezcan intuitivos y coherentes, más allá de la modalidad que escojas. KINTO ofrece una experiencia uniforme de distintos modos de transporte y formas de pago, desde vehículos compartidos hasta suscripciones flexibles, para todas las necesidades y todas las capacidades en una solución inclusiva
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (2) ---
+    - 0800-888-MOBI -> tel:08008886624
+    - Conocé más sobre KINTO -> https://www.kinto-mobility.com.ar/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/garantia-toyota/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Garantía Toyota - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Garantía Toyota
+  [H1] Nos mueve tu tranquilidad
+  Conscientes de la confianza y alta calidad que depositamos en nuestros vehículos, lanzamos Toyota 10, nuestra garantía de hasta 10 años o 200.000 km.
+  Con cada servicio de mantenimiento que hagas en nuestros concesionarios oficiales, tu cobertura continúa vigente. Sin trámites extra ni costos adicionales.
+  Pedir un turno
+  [H2] CONTACTANOS!
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (1) ---
+    - Pedir un turno -> https://wa.link/t5wlpv
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/test-drive/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Test Drive - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Test Drive
+  Importante: Válido sólo para residentes de la República Argentina y mayores de 18 años.
+  Test Drive sujeto a disponibilidad según zona de residencia.
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=modelo | tipo=select | opciones=[—Por favor, elegí una opción—, Etios, Toyota 86, Corolla, Camry, RAV4, LC Prado, Etios Cross, Hilux]
+    * name=nombre | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * name=Provincia | tipo=select | opciones=[Misiones, Buenos Aires, Catamarca, Chaco, Chubut, Córdoba, Corrientes, Entre Ríos, Formosa, Jujuy, La Pampa, La Rioja, Mendoza, Neuquén, Río Negro, Salta, San Juan, San Luis, Santa Cruz, Santa Fe, Santiago del Estero, Tierra del Fuego, Tucumán]
+    * name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/usados-toyota-tm/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Usados TM - TMSA
+CONTENIDO DE LA PÁGINA:
+  Filtrar por precio
+  Vista rápida
+  0 KM
+  C-HR Híbrida
+  Vista rápida
+  0 KM
+  Corolla
+  Vista rápida
+  0 KM
+  Corolla Cross
+  Vista rápida
+  0 KM
+  Corolla Hybrid
+  Vista rápida
+  Usados Multimarca
+  FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km
+  $ 20,000,000.00 Precio Sin Impuestos Nacionales: $ 16,528,925.62
+  Vista rápida
+  0 KM
+  Hiace
+  Vista rápida
+  0 KM
+  Hilux
+  Vista rápida
+  0 KM
+  Hilux GR Sport
+  Vista rápida
+  0 KM
+  Land Cruiser Prado
+  Oferta
+  Vista rápida
+  Usados Multimarca
+  PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km
+  $ 17,000,000.00 El precio original era: $17,000,000.00. $ 15,800,000.00 El precio actual es: $15,800,000.00. Precio Sin Impuestos Nacionales: $ 13,057,851.24
+  Vista rápida
+  0 KM
+  RAV4
+  Oferta
+  Vista rápida
+  Usados Multimarca
+  RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km
+  $ 19,800,000.00 El precio original era: $19,800,000.00. $ 18,900,000.00 El precio actual es: $18,900,000.00. Precio Sin Impuestos Nacionales: $ 15,619,834.71
+  1 2
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: standard):
+    * Etiqueta: "Precio mínimo" | Placeholder: "Precio mínimo" | name=min_price | tipo=text
+    * Etiqueta: "Precio máximo" | Placeholder: "Precio máximo" | name=max_price | tipo=text
+    * tipo=submit | texto/valor="Filtrar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (26) ---
+    - [Imagen: C-HR Híbrida] -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - C-HR Híbrida -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - [Imagen: Corolla] -> https://tmsa.com.ar/product/corolla/
+    - Corolla -> https://tmsa.com.ar/product/corolla/
+    - [Imagen: Corolla Cross] -> https://tmsa.com.ar/product/corolla-cross/
+    - Corolla Cross -> https://tmsa.com.ar/product/corolla-cross/
+    - [Imagen: Corolla Hybrid] -> https://tmsa.com.ar/product/corolla-hybrid/
+    - Corolla Hybrid -> https://tmsa.com.ar/product/corolla-hybrid/
+    - [Imagen: FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km] -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - [Imagen: Hiace] -> https://tmsa.com.ar/product/hiace/
+    - Hiace -> https://tmsa.com.ar/product/hiace/
+    - [Imagen: Hilux] -> https://tmsa.com.ar/product/hilux/
+    - Hilux -> https://tmsa.com.ar/product/hilux/
+    - [Imagen: Hilux GR Sport] -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - Hilux GR Sport -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - [Imagen: Land Cruiser Prado] -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - Land Cruiser Prado -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - [Imagen: PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km] -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - [Imagen: RAV4] -> https://tmsa.com.ar/product/rav4/
+    - RAV4 -> https://tmsa.com.ar/product/rav4/
+    - [Imagen: RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km] -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - 2 -> https://tmsa.com.ar/usados-toyota-tm/page/2/
+    - (sin texto / ícono) -> https://tmsa.com.ar/usados-toyota-tm/page/2/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/usados-toyota-tm/page/2/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Usados TM - TMSA - Page 2
+CONTENIDO DE LA PÁGINA:
+  Filtrar por precio
+  Vista rápida
+  Usados Multimarca
+  RENAULT NUEVO SANDERO RS | 2018 | 93.800 km
+  $ 19,100,000.00 Precio Sin Impuestos Nacionales: $ 15,785,123.97
+  Vista rápida
+  0 KM
+  SW4
+  Vista rápida
+  0 KM
+  Yaris Cross
+  Vista rápida
+  0 KM
+  Yaris Hatchback
+  1 2
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: standard):
+    * Etiqueta: "Precio mínimo" | Placeholder: "Precio mínimo" | name=min_price | tipo=text
+    * Etiqueta: "Precio máximo" | Placeholder: "Precio máximo" | name=max_price | tipo=text
+    * tipo=submit | texto/valor="Filtrar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (10) ---
+    - [Imagen: RENAULT NUEVO SANDERO RS | 2018 | 93.800 km] -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - RENAULT NUEVO SANDERO RS | 2018 | 93.800 km -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - [Imagen: SW4] -> https://tmsa.com.ar/product/sw4/
+    - SW4 -> https://tmsa.com.ar/product/sw4/
+    - [Imagen: Yaris Cross] -> https://tmsa.com.ar/product/yaris-cross/
+    - Yaris Cross -> https://tmsa.com.ar/product/yaris-cross/
+    - [Imagen: Yaris Hatchback] -> https://tmsa.com.ar/product/yaris-hatchback/
+    - Yaris Hatchback -> https://tmsa.com.ar/product/yaris-hatchback/
+    - (sin texto / ícono) -> https://tmsa.com.ar/usados-toyota-tm/
+    - 1 -> https://tmsa.com.ar/usados-toyota-tm/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/nosotros/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Nosotros - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Nosotros
+  Somos Toyota Misiones, somos parte de Grupo Metropol. Buscamos desarrollar negocios que trasciendan en el tiempo para promover el crecimiento de la empresa y de las personas.
+  Iniciamos este desafío en 1993 en Posadas. Basados en el respeto y la práctica de nuestros Pilares y Valores pudimos sostener el crecimiento que buscábamos en la provincia sumando una oficina más en Eldorado (2008). Sabemos que la movilidad de la personas está cambiando. Por eso nos enfocamos en brindar un servicio integral en todas las gamas y modelos Toyota.
+  [H4] Toyota Plan de Ahorro
+  asesoramiento y atención para llegar a tu primer TOYOTA.
+  [H4] Kinto
+  para que puedas tener el Toyota que quieras, para lo que quieras, el tiempo que quieras.
+  [H4] Posventa
+  con técnicos especializados en permanente actualización.
+  [H4] Repuestos
+  accesorios para que puedas tener tu auto como 0KM siempre.
+  [H4] Administración de ventas
+  con el asesoramiento y respaldo necesario para elegir el correcto seguro, la financiación acorde a cada cliente y la seguridad de nuestra gestoría.
+  [H4] Usados
+  trato de excelencia con autos que cumplen todos los controles de calidad requeridos por Toyota Misiones.
+  Nuestra Política de Gestión Integrada
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (1) ---
+    - Nuestra Política de Gestión Integrada -> https://tmsa.com.ar/2022/politica-de-gestion-integrada/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/politica-de-gestion-integrada/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Política de Gestión Integrada - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H3] Política de Gestión Integrada
+  TM S.A. concesionario oficial de la marca Toyota, tiene como propósito la COMERCIALIZACIÓN DE VEHÍCULOS NUEVOS Y USADOS EN GENERAL, PROVISIÓN DE SERVICIO DE POSVENTA Y DE REPUESTOS ORIGINALES, brindando a sus clientes una experiencia única de calidad de servicio, cordialidad y cumplimiento, en la la provincia de Misiones. Integrando a su sistema de gestión, los requisitos de la norma ISO 14001:2015 e ISO 9001:2015 , así como los requisitos específicos de TOYOTA ARGENTINA , establecidos en los Manuales de Best in Town, Toyota Service Management Kodawari – TSMK y Club Toyota, asumiendo los siguientes compromisos:
+  ► Implementar y mantener un sistema de gestión de calidad y medioambiental, estableciendo objetivos y metas que permitan desarrollar y promover el mejoramiento continuo de sus procesos internos, así como su desempeño ambiental.
+  ► Optimizar, reducir o evitar cualquier tipo de impacto ambiental originado por la infraestructura o por el desarrollo de nuestras actividades, asumiendo el compromiso de prevenir la contaminación.
+  ► Cumplir con los requisitos legales Nacionales, Provinciales y Municipales aplicables a la actividad de la organización relacionados con sus aspectos ambientales, así como los requisitos legales aplicables al producto/servicio, además de los requisitos legales y otros requisitos establecidos por TOYOTA ARGENTINA.
+  ► Desarrollar un servicio integral a flotas y potenciar actividades de marketing.
+  ► Incrementar los niveles de ventas de 0 km, Usados, Post venta y Repuestos, Plan de Ahorro, manteniendo los márgenes operacionales por unidad, según objetivos de Plan de Negocios y Presupuesto de TMSA.
+  ► Reclutar, seleccionar, realizar una efectiva inducción del personal y posterior capacitación continua, con la finalidad de desarrollar todas sus competencias y desempeño, incluyendo responsabilidades ambientales a los distintos niveles y funciones de la organización, focalizándose en el cliente, conocimiento del producto y técnica aplicada al servicio.
+  ► Gestionar correctamente los residuos generados por las distintas corrientes de sus actividades, proporcionando a los mismos un tratamiento de acuerdo a la legislación y técnicas disponibles.
+  ► Difundir en nuestro personal, clientes, proveedores y comunidad en general, nuestro compromiso con el cuidado del medio ambiente, así como incentivar el desarrollo de proveedores focalizados en el cuidado medioambiental.
+  ► Promover y mantener metodologías modernas y dinámicas del control de gestión y continuo monitoreo del desempeño y resultados.
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (2) ---
+    - ISO 14001:2015 -> https://tmsa.com.ar/2017/wp-content/uploads/2021/07/Certificado-ISO-14001.pdf
+    - ISO 9001:2015 -> https://tmsa.com.ar/2017/wp-content/uploads/2021/07/Certificado-ISO-9001.pdf
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad
+  Año 2021
+  Año 2022
+  Año 2023
+  Año 2024
+  Año 2025
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (5) ---
+    - Año 2021 -> https://tmsa.com.ar/informe-de-sustentabilidad-2021/
+    - Año 2022 -> https://tmsa.com.ar/informe-de-sustentabilidad-2022/
+    - Año 2023 -> https://tmsa.com.ar/informe-de-sustentabilidad-2023/
+    - Año 2024 -> https://tmsa.com.ar/informe-de-sustentabilidad-2024/
+    - Año 2025 -> https://tmsa.com.ar/informe-de-sustentabilidad-2025/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad-2025/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad 2025 - TMSA
+META DESCRIPCIÓN: Reporte de Sustentabilidad 2025 de TM S.A., concesionario oficial Toyota en Misiones: economía circular, cuidado del agua, educación técnica y comunidad.
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad 2025
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad-2024/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad 2024 - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad 2024
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad-2023/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad 2023 - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad 2023
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad-2022/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad 2022 - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad 2022
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/informe-de-sustentabilidad-2021/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Informe de Sustentabilidad 2021 - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Informe de Sustentabilidad 2021
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/contacto/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Contacto - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Contacto
+  [H2] Contactate con un asesor
+  Nuestros asesores te darán información precisa y actualizada sobre todos tus consultas
+  Atención por Whatsapp
+  [H2] Horarios de Atención
+  [H4] POSADAS
+  Lunes a Viernes en horario de corrido de 8:00 a 18:00 Hs. Sábados de 8:00 a 12:00 Hs. (Guardia comercial y Posventa)
+  [H4] ELDORADO
+  Lunes a Viernes en horario de corrido de 8:00 a 18:00 Hs. Sábados de 8:00 a 12:00 Hs. (Guardia comercial y Posventa)
+  [H2] Contacto
+  Email: info@tmsa.com.ar
+  [H2] Cómo llegar
+  [H3] POSADAS
+  Dirección: Av. Uruguay Nº 5550 Posadas, Misiones / CP3300 Teléfonos 0810-555-8672(TMSA) Email: info@tmsa.com.ar
+  [H3] ELDORADO
+  Dirección: Av. San Martín (E) 2554 Km 10. Eldorado, Misiones / CP3380 Teléfonos 0810-555-8672(TMSA) Email: info@tmsa.com.ar
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (4) ---
+    - Atención por Whatsapp -> https://wa.link/t5wlpv
+    - info@tmsa.com.ar -> https://tmsa.com.ar/cdn-cgi/l/email-protection
+    - 0810-555-8672(TMSA) -> tel:08105558672
+    - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/consultas-y-reclamos/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Consultas y Reclamos - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Contacto
+  [H2] Consultas y Reclamos
+  Email: info@tmsa.com.ar
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=your-recipient | tipo=select | opciones=[Por favor seleccione un área, General, Ventas (0Km y usados), Postventa (Servicio - Accesorios - Repuestos), Plan de Ahorro, Kinto (Alquiler)]
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * Placeholder: "Por favor envíe su mensaje, consulta, reclamo o queja." | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (1) ---
+    - info@tmsa.com.ar -> https://tmsa.com.ar/cdn-cgi/l/email-protection
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/bases-y-condiciones-del-sorteo-mochila-toyota-collection/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Bases y Condiciones del Sorteo “MOCHILA TOYOTA COLLECTION” - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H3] Bases y Condiciones del Sorteo
+  [H4] Mochila Toyota Collection
+  [H3] BASES Y CONDICIONES DEL SORTEO “MOCHILA TOYOTA COLLECTION”
+  1. ORGANIZADOR: El presente sorteo es organizado por Toyota Misiones TM S.A., CUIT 33-67233762-9 (en adelante, “El Organizador”), con domicilio en  Av. Uruguay 5550, Posadas, Misiones (el “Domicilio del Organizador”), llevará a cabo un sorteo sin obligación de compra (en adelante “ Concurso ” o “ Promoción ”, indistintamente) el cual se regirá en un todo de conformidad a las siguientes bases y condiciones (“ Bases y Condiciones ”), durante todo el plazo de vigencia y hasta el 30 de junio de 2025 a las 23:59 hs (Hora de Argentina) días contados a partir de la finalización del mismo.
+  1.1 La participación en la Promoción implica el pleno conocimiento y aceptación de las disposiciones descriptas en estas Bases y Condiciones y de la Política de Privacidad.
+    - VIGENCIA Y ALCANCE GEOGRAFICO : El sorteo estará vigente desde el 16 de junio de 2025 a las 00:01 hs, hasta el 30 de junio de 2025 a las 23:59 hs (Hora de Argentina) inclusive (“ Plazo ”) con alcance geográfico exclusivo para los Participantes con domicilio en la Provincia de Misiones, República Argentina (el “ Territorio ”). Cualquier participación fuera de este período no será considerada.
+    - PREMIO : El premio en juego para el Participante que resulte sorteado (“ Participante Ganador ”), y cumpla y acredite la totalidad de los requisitos establecidos en las presentes Bases y Condiciones serán:
+  PREMIO: Se sorteará UNA (1) Mochila Toyota Collection tipo urbana. El premio no es canjeable por dinero en efectivo, ni por otros bienes o servicios. El premio es intransferible.
+  3.1 El Premio no incluye ninguna otra prestación, bien o servicio distinto a lo detallado en estas Bases. Todos los gastos en los que se incurra a efectos de percibir el premio quedan a exclusivo costo y cargo del Participante Ganador. El Premio es personal e intransferible y no podrá exigirse su canje por dinero ni por otros bienes o servicios. Asimismo, no podrá ser adquirido en ningún caso para su reventa y/o aplicación comercial o de promoción. El Organizador no será responsable por ningún daño o perjuicio, de cualquier tipo que sufra el ganador o terceros, con motivo de o en relación con el uso del Premio. En caso de que los Participantes no puedan cumplir con las condiciones establecidas por el Organizador para la entrega del Premio, los mismos perderán automáticamente todo derecho a la asignación del Premio
+    - PARTICIPANTES : Podrán participar de este sorteo personas físicas, mayores de dieciocho (18) años, que tengan domicilio en la Provincia de Misiones, Argentina y aquellos clientes que hayan retirado su unidad 0KM con TM S.A. desde el 01 de enero del 2025. No podrán participar empleados del Organizador, ni de sus empresas relacionadas, ni sus familiares directos hasta el segundo grado de consanguinidad o afinidad. La participación en este sorteo implica la aceptación total e incondicional de estas Bases y Condiciones.
+    - MECÁNICA DE PARTICIPACIÓN: Para participar, los usuarios deberán seguir los siguientes pasos en la plataforma de Instagram: (a) Seguir la cuenta oficial de El Organizador: @Toyota.Misiones. (b) Participan todos los clientes que hayan retirado su unidad 0KM con TM S.A. desde el 1 de enero del 2025. (c) Para participar, deberán descargar la App Toyota, crear un usuario, registrar su vehículo y notificarnos por mensaje directo o WhatsApp para validar su inscripción.
+    - SELECCIÓN Y ASIGNACIÓN DE LOS PREMIOS: El sorteo de la presente Promoción se llevará a cabo el 01 de julio de 2025 , en las instalaciones de El Organizador, o de forma online, lo cual será comunicado. En dicha oportunidad se seleccionará de manera aleatoria un (1) ganador titular y dos (2) suplentes para el caso de que el titular no cumpla con los requisitos o no pueda ser contactado. Se procederá a la verificación de registro dentro de la APP Toyota para que sus datos sean validados.
+  El ganador será seleccionado de forma aleatoria, mediante una herramienta de sorteo online que extraiga un ganador entre todos los participantes que cumplan con los requisitos.
+  6.1 Será condición para la asignación del Premio que el potencial Participante Ganador cumpla con todos los requisitos detallados en estas Bases y que haya dado cumplimiento a los requisitos establecidos en el punto 4 para ser considerado Participante.
+  6.2 Cumplidas las condiciones mencionadas, el Participante que reúna la totalidad de los requisitos establecidos en estas Bases y Condiciones y haya salido sorteado será considerado ganador del Premio. Una vez acreditada la entrega del Premio en el Domicilio del Organizador al Participante Ganador, éste no tendrá nada que reclamar bajo ningún concepto al Organizador. Adicionalmente, serán sorteados dos (2) Participantes suplentes únicamente para el caso que el Participante Ganador no cumpla con la totalidad de las obligaciones establecidas en las presentes, quedando este último sin posibilidad de reclamo alguno contra el Organizador.
+    - NOTIFICACIÓN Y ENTREGA DEL PREMIO . El ganador será contactado por mensaje privado (DM) en la red social utilizada en la participación el mismo día del sorteo o por WhatsApp registrado en la APP Toyota. Tendrá un plazo de 48 horas hábiles para responder y coordinar la entrega del premio. En caso de no obtener respuesta en dicho plazo, se procederá a contactar al primer suplente y así sucesivamente. La entrega del premio se coordinará en la sucursal de Posadas, Misiones. El ganador deberá presentar su DNI para la validación de sus datos.
+    - PUBLICIDAD DEL GANADOR: El Participante Ganador autoriza expresamente al Organizador, sin que esto les otorgue derecho a la percepción de suma alguna, a difundir su nombre, datos de identificación, imágenes y voces, ya sean fijas o en movimiento, pudiendo editarlas en caso de considerarlo conveniente, con fines publicitarios y promocionales en la República Argentina, en todos los medios de comunicación electrónicos -incluidos redes sociales como Facebook, Instagram o Twitter-, audiovisuales, gráficos y/u otros ya sea creados o a crearse y en todas las formas que el Organizador disponga, hasta transcurridos tres (3) años de finalizada la Vigencia de la Promoción.
+  8.1 Por el sólo hecho de participar en la Promoción, Los Participantes garantizan: (a) que son únicos y exclusivos responsables por los datos que suministren y (b) que mantendrán indemne al Organizador de las consecuencias de cualquier reclamo que estos pudieran recibir de cualquier tercero con relación a o con motivo de la información de tales datos y/o con motivo de la utilización del Premio. La falta de veracidad de estos les hará perder todo derecho a la asignación de los Premios. Asimismo, el Participante es responsable y se compromete a mantener indemne al Organizador, sus respectivos directores, funcionarios, empleados, agentes, accionistas, licenciantes, ante cualquier daño, incluyendo costos y gastos (incluidos, sin limitación, honorarios de abogados) resultante de: (a) el uso indebido del Premio o las actividades relacionadas con el mismo por el Participante Ganador (b) toda violación de estas Bases y Condiciones que haga el Participante o que se hagan a través de su registro y/o por un tercero por quien este último legalmente deba responder; o (c) cualquier acusación que recaiga sobre una publicación o declaración o material del Participante por infringir o violar derechos de autor, marca registrada o de hecho, secreto comercial, privacidad u otros derechos de propiedad intelectual o derechos del Organizador o de terceros, (d) todo comentario, mensaje o acto que pudiera generar afectación al derecho a la intimidad de terceros Participantes y/o de cualquier tercero.
+    - El Participante Ganador. El Participante Ganador obtendrá el respectivo premio indicado en el punto 3 de las presentes, premio que podrá ser utilizado por el Participante Ganador, respecto del cual el Organizador deja expresa constancia que no tiene injerencia ni responsabilidad alguna. En ese sentido, el Organizador no es responsable por el Premio otorgado ni por las consecuencias de su utilización por el Ganador y/o por cualquier tercero.
+    - EXCLUSIÓN DE RESPONSABILIDAD: El Organizador no se responsabiliza por fallas en la conexión a internet, problemas técnicos, errores humanos o de cualquier otra índole que puedan afectar la participación o la selección del ganador como también a la correcta descarga de la aplicación.
+    - DISPOSICIONES GENERALES: a) La participación en el sorteo implica la aceptación total de estas Bases y Condiciones. b) El Organizador se reserva el derecho de modificar, suspender o cancelar el sorteo en cualquier momento, si así lo considera necesario, previa comunicación a los participantes. c) Toda situación no prevista en estas Bases y Condiciones será resuelta por El Organizador. d) Este sorteo no está patrocinado, avalado, administrado ni asociado en modo alguno con Meta (Instagram o Facebook) como tampoco con Toyota Argentina S.A.. La información proporcionada es para El Organizador, TM S.A. y no podrá ser utilizada para Instagram o Facebook.
+    - DATOS PERSONALES. El hecho de participar en la Promoción se entiende como una aceptación del Participante a las condiciones sobre uso de sus datos personales aquí expuestas y de aquellas contenidas en la Política de Privacidad que se detallan. La provisión de los datos personales por parte de los Participantes de la Promoción es voluntaria, sin perjuicio de ser un requisito necesario para participar en la misma. El registro y participación en la promoción implicará el otorgamiento por parte del Participante, del consentimiento previsto en los artículos 5º y 11º de la Ley 25.326 de la República Argentina. Todo Participante de la acción presta su consentimiento para que los datos recabados por el Organizador en cumplimiento o con ocasión de este sorteo, sean almacenados en una base de datos administrada por TM S.A. y/o por quien ésta a su exclusivo criterio designe.
+  El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley Nº 25.326 de la República Argentina. Los Participantes podrán requerir que dicha información les sea suministrada, actualizada, rectificada, o removida de la base de datos a su pedido. A tales efectos deberán enviar un correo electrónico a la dirección info@tmsa.com.ar . De acuerdo a lo establecido en la Disposición DNPDP 10/2008: “La Dirección Nacional De Protección De Datos Personales, Órgano de Control de la Ley Nº 25.326, tiene la atribución de atender las denuncias y reclamos que se interpongan con relación al incumplimiento de las normas sobre protección de datos personales.” Todo Participante de la Promoción presta conformidad para que sus datos personales suministrados o recabados por el Organizador en virtud de la Promoción puedan ser tratados por el Organizador o quien éste designe, cedidos y/o transferidos por éste a terceros, nacionales o extranjeros, con las siguientes finalidades: (i) organización interna por parte del Organizador; (ii) análisis a fin de implementar mejoras en futuras promociones; (iii) publicidad y marketing de productos y servicios ofrecidos por el Organizador y/o terceras empresas; (iv) promoción y venta de productos y servicios ofrecidos por el Organizador y/o terceras empresas. Asimismo los Participantes autorizan a la empresas y a sus vinculadas en forma directa y/o indirecta, a utilizar los datos personales para las finalidades enumeradas precedentemente. El Organizador podrá enviar a los Participantes notificaciones, noticias y novedades de su interés, incluyendo pero no limitándose a ofertas de productos y servicios propios y/o de terceros y/o asociada a terceros correspondientes -o no- al rubro o actividad del Organizador, además de aquellas que revistan el carácter de notificaciones de índole institucional o legal.
+  Los Participantes aceptan y autorizan a que la información provista por ellos y/o recolectada por el Organizador podría ser almacenada en servidores de terceros y tratada por estos, los cuales podrían estar radicados en Argentina y/o en el exterior. El Organizador se compromete a asegurar el efectivo cumplimiento por parte de los terceros prestadores de servicios de almacenamiento y tratamiento de datos, de todas las disposiciones de la Ley de Protección de Datos Personales N° 25.326 y de las normas complementarias en materia de protección de datos personales. Los Participantes asimismo prestan su consentimiento para que el Organizador, en caso de considerarlo necesario realice consultas a bases de datos públicas, privadas, empresas especializadas, organismos gubernamentales y centrales de crédito, entre otras, que permitan comprobar la veracidad de los datos e información puesta a disposición por los Participantes.
+  Si el Participante no desea recibir por parte del Organizador o terceros autorizados por éste novedades y noticias a su correo electrónico declarado, podrá comunicar tal circunstancia por escrito enviando un mail al Organizador a la casilla de correo info@tmsa.com.ar quien procederá a suspender el envío de tales comunicaciones.
+    - El aplicativo “App Toyota” puede contener enlaces a otros sitios web de terceros ajenos al Organizador. Dichos sitios de terceros se rigen por sus propias bases y condiciones, que el Organizador deberá aceptar independientemente de la aceptación de las presentes Bases y Condiciones. El acceso a dichos sitios por el Participante será bajo su única y exclusiva responsabilidad. El Organizador no será responsable por el contenido incluido en sitios de terceros ni por actos u omisiones de terceros. La propiedad de los datos e información de las líneas de colectivos mencionados o contenidos en el sitio mencionados, pertenecen a sus respectivos explotadores y/o titulares de cada línea y/o servicio. Facebook, Twitter e Instagram ni ninguna otra red social patrocinan, avalan o administran de modo alguno la presente Promoción, ni se encuentran asociadas al Organizador.
+    - MODIFICACIÓN DE LAS BASES . El Organizador podrá modificar estas Bases siempre que no se altere la esencia de la Promoción y que ello no implique disminución de los Premios, no existiendo derecho a reclamo alguno por parte de los Participantes. En caso de configurarse un caso fortuito o fuerza mayor o circunstancias excepcionales no imputables al Organizador que impliquen la cancelación o suspensión de la Promoción o de la Promoción, el Organizador no tendrá responsabilidad alguna.
+    - PROHIBICIONES. Está prohibido y será anulado cualquier intento o método de participación en la Promoción que se realice por cualquier proceso, técnica o mecánica de participación distinta a la detallada en estas Bases.
+    - Aceptación . La participación en la Promoción implica la aceptación de las decisiones que el Organizador adopte con relación a esta Promoción. El Participante podrá optar por no registrarse en el aplicativo “App Toyota” o no aceptar la invitación al presente Concurso, pero entendiendo que no podrá tener acceso ni participar de la presente. Los datos que puedan obtenerse del Usuario con motivo o en ocasión de la utilización de la Aplicación serán considerados confidenciales y serán utilizados a los fines detallados en las presentes Bases y Condiciones y en los términos de la Política de Privacidad del Organizador que se detalla al presente, la cual deberá ser aceptada por el Participante como requisito para su participación en esta Promoción.
+  17. Jurisdicción. Las presentes Bases y Condiciones están sujetas a la legislación de la República Argentina. A los efectos del presente sorteo, las Partes: (a) se someten a la jurisdicción de los Tribunales Nacionales Ordinarios con asiento en la Ciudad Autónoma de Buenos Aires, con renuncia expresa a cualquier otro fuero y/o jurisdicción; y (b) constituyen domicilio en: el Organizador en aquel indicado en el punto 1 y, los Participantes en aquél que hubiera indicado al momento de su registración, en donde se tendrán por válidas todas las notificaciones, citaciones, reclamos, emplazamientos, y demás diligencias judiciales y extrajudiciales que se practiquen.
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (1) ---
+    - info@tmsa.com.ar -> https://tmsa.com.ar/cdn-cgi/l/email-protection
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/instagram-feed/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Instagram feed - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H3] Instagram element
+  Add beautiful instagram images anywhere on your site
+  [H3] Simple Grid
+  [H3] full width slider
+  [H3] Simple slider
+  [H3] full width slider Black and white
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/track-order/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Track your order - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H1] Track your order
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: woocommerce-form woocommerce-form-track-order track_order):
+    * Etiqueta: "ID de pedido" | Placeholder: "Se encuentra en tu correo electrónico de confirmación de pedido." | name=orderid | tipo=text
+    * Etiqueta: "Correo electrónico de facturación" | Placeholder: "El correo electrónico que utilizaste durante el pago." | name=order_email | tipo=text
+    * name=track | tipo=submit | texto/valor="Seguir"
+
+==========================================================================================
+6. CONTENIDO COMPLETO — CATEGORÍAS DE PRODUCTOS
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product-category/0-km/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): 0 KM - TMSA
+CONTENIDO DE LA PÁGINA:
+  Vista rápida
+  0 KM
+  C-HR Híbrida
+  Vista rápida
+  0 KM
+  Corolla
+  Vista rápida
+  0 KM
+  Corolla Cross
+  Vista rápida
+  0 KM
+  Corolla Hybrid
+  Vista rápida
+  0 KM
+  Hiace
+  Vista rápida
+  0 KM
+  Hilux
+  Vista rápida
+  0 KM
+  Hilux GR Sport
+  Vista rápida
+  0 KM
+  Land Cruiser Prado
+  Vista rápida
+  0 KM
+  RAV4
+  Vista rápida
+  0 KM
+  SW4
+  Vista rápida
+  0 KM
+  Yaris Cross
+  Vista rápida
+  0 KM
+  Yaris Hatchback
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (24) ---
+    - [Imagen: C-HR Híbrida] -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - C-HR Híbrida -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - [Imagen: Corolla] -> https://tmsa.com.ar/product/corolla/
+    - Corolla -> https://tmsa.com.ar/product/corolla/
+    - [Imagen: Corolla Cross] -> https://tmsa.com.ar/product/corolla-cross/
+    - Corolla Cross -> https://tmsa.com.ar/product/corolla-cross/
+    - [Imagen: Corolla Hybrid] -> https://tmsa.com.ar/product/corolla-hybrid/
+    - Corolla Hybrid -> https://tmsa.com.ar/product/corolla-hybrid/
+    - [Imagen: Hiace] -> https://tmsa.com.ar/product/hiace/
+    - Hiace -> https://tmsa.com.ar/product/hiace/
+    - [Imagen: Hilux] -> https://tmsa.com.ar/product/hilux/
+    - Hilux -> https://tmsa.com.ar/product/hilux/
+    - [Imagen: Hilux GR Sport] -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - Hilux GR Sport -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - [Imagen: Land Cruiser Prado] -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - Land Cruiser Prado -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - [Imagen: RAV4] -> https://tmsa.com.ar/product/rav4/
+    - RAV4 -> https://tmsa.com.ar/product/rav4/
+    - [Imagen: SW4] -> https://tmsa.com.ar/product/sw4/
+    - SW4 -> https://tmsa.com.ar/product/sw4/
+    - [Imagen: Yaris Cross] -> https://tmsa.com.ar/product/yaris-cross/
+    - Yaris Cross -> https://tmsa.com.ar/product/yaris-cross/
+    - [Imagen: Yaris Hatchback] -> https://tmsa.com.ar/product/yaris-hatchback/
+    - Yaris Hatchback -> https://tmsa.com.ar/product/yaris-hatchback/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product-category/usados-toyota/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Usados Toyota - TMSA
+CONTENIDO DE LA PÁGINA:
+  No se encontraron productos que concuerden con la selección.
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product-category/usados-certificados/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Usados Certificados - TMSA
+CONTENIDO DE LA PÁGINA:
+  [H3] Usados Certificados
+  La marca que sienta sus bases en el compromiso de la automotriz con la calidad, durabilidad e innovación, se destaca por el estricto proceso de selección de vehículos, que poseen todos los servicios realizados en Concesionarios oficiales y cuentan con una rigurosa inspección de calidad que verifica 150 puntos técnico/mecánicos específicos, realizada por nuestros técnicos especializados.
+  Los Usados Certificados Toyota poseen garantía de 1 año o 20.000km.
+  No se encontraron productos que concuerden con la selección.
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product-category/usados-multimarca/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Usados Multimarca - TMSA
+CONTENIDO DE LA PÁGINA:
+  Filtrar por precio
+  Vista rápida
+  Usados Multimarca
+  FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km
+  $ 20,000,000.00 Precio Sin Impuestos Nacionales: $ 16,528,925.62
+  Oferta
+  Vista rápida
+  Usados Multimarca
+  PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km
+  $ 17,000,000.00 El precio original era: $17,000,000.00. $ 15,800,000.00 El precio actual es: $15,800,000.00. Precio Sin Impuestos Nacionales: $ 13,057,851.24
+  Oferta
+  Vista rápida
+  Usados Multimarca
+  RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km
+  $ 19,800,000.00 El precio original era: $19,800,000.00. $ 18,900,000.00 El precio actual es: $18,900,000.00. Precio Sin Impuestos Nacionales: $ 15,619,834.71
+  Vista rápida
+  Usados Multimarca
+  RENAULT NUEVO SANDERO RS | 2018 | 93.800 km
+  $ 19,100,000.00 Precio Sin Impuestos Nacionales: $ 15,785,123.97
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: standard):
+    * Etiqueta: "Precio mínimo" | Placeholder: "Precio mínimo" | name=min_price | tipo=text
+    * Etiqueta: "Precio máximo" | Placeholder: "Precio máximo" | name=max_price | tipo=text
+    * tipo=submit | texto/valor="Filtrar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (8) ---
+    - [Imagen: FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km] -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - [Imagen: PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km] -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+    - [Imagen: RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km] -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+    - [Imagen: RENAULT NUEVO SANDERO RS | 2018 | 93.800 km] -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - RENAULT NUEVO SANDERO RS | 2018 | 93.800 km -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+
+==========================================================================================
+7. CONTENIDO COMPLETO — CATÁLOGO DE VEHÍCULOS TOYOTA 0 KM (12 MODELOS)
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/hilux/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Hilux - TMSA
+META DESCRIPCIÓN: Toyota Hilux: Superación por encima del cambio La nueva generación de Hilux viene a demostrar una vez más, que sólo una Hilux puede superar una Hilux. Esto se comprueba incrementando la robustez de su nuevo chasis y su carrocería más reforzada, equipándola con una motorización más potente y eficiente, sumando novedades estéticas, impulsadas por sus robustas y emocionales líneas de diseño, tecnología de avanzada e increíble confort interior. La nueva Hilux es capaz de superar todo tipo de desafíos.
+PRODUCTO: Hilux
+DESCRIPCIÓN CORTA:
+  Toyota Hilux: Superación por encima del cambio
+  La nueva generación de Hilux viene a demostrar una vez más, que sólo una Hilux puede superar una Hilux. Esto se comprueba incrementando la robustez de su nuevo chasis y su carrocería más reforzada, equipándola con una motorización más potente y eficiente, sumando novedades estéticas, impulsadas por sus robustas y emocionales líneas de diseño, tecnología de avanzada e increíble confort interior. La nueva Hilux es capaz de superar todo tipo de desafíos.
+CONTENIDO DE LA PÁGINA:
+  [H1] Hilux
+  Inicio / 0 KM
+  [H2] Toyota Hilux: Superación por encima del cambio
+  La nueva generación de Hilux viene a demostrar una vez más, que sólo una Hilux puede superar una Hilux. Esto se comprueba incrementando la robustez de su nuevo chasis y su carrocería más reforzada, equipándola con una motorización más potente y eficiente, sumando novedades estéticas, impulsadas por sus robustas y emocionales líneas de diseño, tecnología de avanzada e increíble confort interior. La nueva Hilux es capaz de superar todo tipo de desafíos.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (12) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/pick-up?https%3A%2F%2Fwww.etoyota.com.ar%2F0km%2Fpick-up=undefined&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_hilux_simple.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_180515-Toyota3164-RETOQUE-1024x710-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_NH3322-C-1024x551-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_NHA6031-RETOQUE-1024x845-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_NHA6045-scaled-e1592349433560-1008x1024-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_NHA6091-1024x768-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_PARRILLA-1024x683-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux-gr-sport/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-cross/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/hilux-gr-sport/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Hilux GR Sport - TMSA
+META DESCRIPCIÓN: Hilux GR Sport: Todo el espíritu deportivo del mundo TOYOTA GAZOO RACING El espíritu de la Nueva Hilux GR Sport es expandir aún más la confianza de manejo, anclado en una mayor erogación de potencia, y mejoras en la suspensión. La mayor entrega de potencia del motor V6 se complementa y soporta con la suspensión re-calibrada para adaptarse a las mayores aceleraciones y nuevas distribuciones de peso. Por su parte, las versiones diésel mantienen el excelente nivel de performance de la Hilux GR Sport. La estética exterior de presenta una imagen más deportiva y a la vez, más sofisticada. Preparada para cualquier desafío.
+PRODUCTO: Hilux GR Sport
+DESCRIPCIÓN CORTA:
+  Hilux GR Sport: Todo el espíritu deportivo del mundo TOYOTA GAZOO RACING
+  El espíritu de la Nueva Hilux GR Sport es expandir aún más la confianza de manejo, anclado en una mayor erogación de potencia, y mejoras en la suspensión.
+  La mayor entrega de potencia del motor V6 se complementa y soporta con la suspensión re-calibrada para adaptarse a las mayores aceleraciones y nuevas distribuciones de peso.
+  Por su parte, las versiones diésel mantienen el excelente nivel de performance de la Hilux GR Sport.
+  La estética exterior de presenta una imagen más deportiva y a la vez, más sofisticada.
+  Preparada para cualquier desafío.
+CONTENIDO DE LA PÁGINA:
+  [H1] Hilux GR Sport
+  Inicio / 0 KM
+  [H2] Hilux GR Sport: Todo el espíritu deportivo del mundo TOYOTA GAZOO RACING
+  El espíritu de la Nueva Hilux GR Sport es expandir aún más la confianza de manejo, anclado en una mayor erogación de potencia, y mejoras en la suspensión. La mayor entrega de potencia del motor V6 se complementa y soporta con la suspensión re-calibrada para adaptarse a las mayores aceleraciones y nuevas distribuciones de peso. Por su parte, las versiones diésel mantienen el excelente nivel de performance de la Hilux GR Sport. La estética exterior de presenta una imagen más deportiva y a la vez, más sofisticada. Preparada para cualquier desafío.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (14) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/deportivos?prefn1=modelName&prefv1=Hilux+GR-Sport&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_hilux_gr.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grALTA1-1024x683-1.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grALTA2-1024x682-1.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grALTA3-1024x683-1.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grDETALLE-RUEDA-GAZOO-2019-scaled-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grFAD-2019-10-29-TGR-600-v1-1024x684-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grGAZOO10.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grINTERIOR-DETALLE-3.4GAZZO-2019-OUT-1024x683-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hilux_grINTERIOR-DETALLE-GAZZO-2019-v2-scaled-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/sw4/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/sw4/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): SW4 - TMSA
+META DESCRIPCIÓN: Toyota SW4: Bienvenido a tu momento La nueva SW4 llegó para demostrar que se puede combinar de manera perfecta toda la fortaleza con máxima elegancia y sofisticación.
+PRODUCTO: SW4
+DESCRIPCIÓN CORTA:
+  Toyota SW4: Bienvenido a tu momento
+  La nueva SW4 llegó para demostrar que se puede combinar de manera perfecta toda la fortaleza con máxima elegancia y sofisticación.
+CONTENIDO DE LA PÁGINA:
+  [H1] SW4
+  Inicio / 0 KM
+  [H2] Toyota SW4: Bienvenido a tu momento
+  La nueva SW4 llegó para demostrar que se puede combinar de manera perfecta toda la fortaleza con máxima elegancia y sofisticación.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (12) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/deportivos?prefn1=modelName&prefv1=Hilux+GR-Sport&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_sw4_.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_NHG3001-crop-ret-2-1024x571-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_NHG3101-ca-1024x397-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_NHG6031.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_NHG6064-ret-5-ca-scaled-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_NHG6068.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/sw4_sw4-ok-3-1024x717-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/c-hr-hibrida/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux-gr-sport/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/corolla/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Corolla - TMSA
+META DESCRIPCIÓN: Toyota Corolla: Calidad, Diseño, Confort y Durabilidad. Corolla es la combinación perfecta de calidad, diseño, confort y durabilidad. Sus más de 40 millones de unidades comercializadas a nivel mundial, desde su lanzamiento en 1966, lo posicionaron como el “Auto Más Vendido de la Historia”. Es decir, el más elegido.
+PRODUCTO: Corolla
+DESCRIPCIÓN CORTA:
+  Toyota Corolla: Calidad, Diseño, Confort y Durabilidad.
+  Corolla es la combinación perfecta de calidad, diseño, confort y durabilidad. Sus más de 40 millones de unidades comercializadas a nivel mundial, desde su lanzamiento en 1966, lo posicionaron como el “Auto Más Vendido de la Historia”. Es decir, el más elegido.
+CONTENIDO DE LA PÁGINA:
+  [H1] Corolla
+  Inicio / 0 KM
+  [H2] Toyota Corolla: Calidad, Diseño, Confort y Durabilidad.
+  Corolla es la combinación perfecta de calidad, diseño, confort y durabilidad. Sus más de 40 millones de unidades comercializadas a nivel mundial, desde su lanzamiento en 1966, lo posicionaron como el “Auto Más Vendido de la Historia”. Es decir, el más elegido.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (12) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/autos?cgid=Autos&prefn1=modelName&prefv1=Corolla&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/small_corolla_inventory_image_f0655e83ca.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR1002b_16-1024x743-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR1508c_16-moldura-1024x743-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/CORO1702-1003-1024x727-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/CORO1702-2003-1024x508-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/CORO1702-2003-gris-1024x508-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/CORO1702-3018-1024x728-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-hybrid/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/yaris-hatchback/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/corolla-hybrid/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Corolla Hybrid - TMSA
+META DESCRIPCIÓN: Siempre adelante El nuevo sistema híbrido auto recargable de Corolla está compuesto por dos motores (naftero 1.8L + eléctrico) que trabajan conjuntamente para brindar una experiencia de conducción única. El sistema de seguridad Toyota Safety Sense (TSS) complementa al conductor en diversas situaciones de peligro para mitigar o evitar accidentes de tránsito.
+PRODUCTO: Corolla Hybrid
+DESCRIPCIÓN CORTA:
+  Siempre adelante
+  El nuevo sistema híbrido auto recargable de Corolla está compuesto por dos motores (naftero 1.8L + eléctrico) que trabajan conjuntamente para brindar una experiencia de conducción única. El sistema de seguridad Toyota Safety Sense (TSS) complementa al conductor en diversas situaciones de peligro para mitigar o evitar accidentes de tránsito.
+CONTENIDO DE LA PÁGINA:
+  [H1] Corolla Hybrid
+  Inicio / 0 KM
+  [H2] Siempre adelante
+  El nuevo sistema híbrido auto recargable de Corolla está compuesto por dos motores (naftero 1.8L + eléctrico) que trabajan conjuntamente para brindar una experiencia de conducción única. El sistema de seguridad Toyota Safety Sense (TSS) complementa al conductor en diversas situaciones de peligro para mitigar o evitar accidentes de tránsito.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (11) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km?prefn1=fuel&prefn2=modelName&prefv1=Hybrid&prefv2=Corolla+Hybrid&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/small_corollahybrid_inventory_image_1bd6064aa8.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/AUDIO-TASA-OUT-scaled-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/CORO1811-4029-OUT-1024x727-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/INT_MAIN-out-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/INT_SIDE-OUT-AB-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/SPEED_METER-OUT-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-cross/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/corolla-cross/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Corolla Cross - TMSA
+META DESCRIPCIÓN: LLEGÓ LA SUV QUE ESTABAS ESPERANDO Con el ADN Toyota que te asegura máxima seguridad y confort. Una propuesta más que se suma a la sección de híbridos, una nueva opción ECO. Su amplitud lo convierte en la mejor opción para la familia. El Corolla Cross presenta dos propuestas de motorizaciones modernas y eficientes. Por un lado el sistema híbrido único en el segmento que combina un motor a combustión de 1.8 lts. y uno eléctrico. Y por otro lado, una motorización "Dynamic Force” de 2.0 lts. que logra un equilibrio entre bajo consumo de combustible y una gran potencia. La habitabilidad del vehículo ha sido perfeccionada gracias a la mejora en la posición de conducción, espacio, comodidad y una mejor visibilidad. Una experiencia completamente gratificante para todos los ocupantes. En materia de seguridad, el Nuevo Corolla Cross cuenta con 7 airbags de serie, y control de estabilidad (VSC), control de tracción (TRC) y el sistema de seguridad activa Toyota Safety Sense*
+PRODUCTO: Corolla Cross
+DESCRIPCIÓN CORTA:
+  LLEGÓ LA SUV QUE ESTABAS ESPERANDO
+  Con el ADN Toyota que te asegura máxima seguridad y confort. Una propuesta más que se suma a la sección de híbridos, una nueva opción ECO. Su amplitud lo convierte en la mejor opción para la familia.
+  El Corolla Cross presenta dos propuestas de motorizaciones modernas y eficientes. Por un lado el sistema híbrido único en el segmento que combina un motor a combustión de 1.8 lts. y uno eléctrico. Y por otro lado, una motorización “Dynamic Force” de 2.0 lts. que logra un equilibrio entre bajo consumo de combustible y una gran potencia.
+  La habitabilidad del vehículo ha sido perfeccionada gracias a la mejora en la posición de conducción, espacio, comodidad y una mejor visibilidad. Una experiencia completamente gratificante para todos los ocupantes.
+  En materia de seguridad, el Nuevo Corolla Cross cuenta con 7 airbags de serie, y control de estabilidad (VSC), control de tracción (TRC) y el sistema de seguridad activa Toyota Safety Sense*
+CONTENIDO DE LA PÁGINA:
+  [H1] Corolla Cross
+  Inicio / 0 KM
+  [H2] LLEGÓ LA SUV QUE ESTABAS ESPERANDO
+  Con el ADN Toyota que te asegura máxima seguridad y confort. Una propuesta más que se suma a la sección de híbridos, una nueva opción ECO. Su amplitud lo convierte en la mejor opción para la familia.
+  El Corolla Cross presenta dos propuestas de motorizaciones modernas y eficientes. Por un lado el sistema híbrido único en el segmento que combina un motor a combustión de 1.8 lts. y uno eléctrico. Y por otro lado, una motorización “Dynamic Force” de 2.0 lts. que logra un equilibrio entre bajo consumo de combustible y una gran potencia.
+  La habitabilidad del vehículo ha sido perfeccionada gracias a la mejora en la posición de conducción, espacio, comodidad y una mejor visibilidad. Una experiencia completamente gratificante para todos los ocupantes.
+  En materia de seguridad, el Nuevo Corolla Cross cuenta con 7 airbags de serie, y control de estabilidad (VSC), control de tracción (TRC) y el sistema de seguridad activa Toyota Safety Sense*
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (13) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/suv?prefn1=modelName&prefv1=Corolla+Cross&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_corolla_cross_hybrid.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3001.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3002.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3003.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3010.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3014.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/COR_W_2005-3015.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/TOYOTA_LUCES-02.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hilux/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla-hybrid/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/yaris-hatchback/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Yaris Hatchback - TMSA
+META DESCRIPCIÓN: Toyota Yaris: El hatchback cinco puertas de Toyota. Hay personas que viven los momentos y otros, más aventurados, que eligen crearlos. El nuevo Yaris representa esas mismas convicciones y actitudes como ser explorador, capaz y decidido, protagonista y arquitecto de su propio destino.
+PRODUCTO: Yaris Hatchback
+DESCRIPCIÓN CORTA:
+  Toyota Yaris: El hatchback cinco puertas de Toyota.
+  Hay personas que viven los momentos y otros, más aventurados, que eligen crearlos. El nuevo Yaris representa esas mismas convicciones y actitudes como ser explorador, capaz y decidido, protagonista y arquitecto de su propio destino.
+CONTENIDO DE LA PÁGINA:
+  [H1] Yaris Hatchback
+  Inicio / 0 KM
+  [H2] Toyota Yaris: El hatchback cinco puertas de Toyota.
+  Hay personas que viven los momentos y otros, más aventurados, que eligen crearlos. El nuevo Yaris representa esas mismas convicciones y actitudes como ser explorador, capaz y decidido, protagonista y arquitecto de su propio destino.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (5) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km?prefn1=modelName&prefv1=Yaris+Hatchback&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/small_yarishatchback_inventory_image_836faae4f3.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/corolla/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/yaris-cross/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Yaris Cross - TMSA
+META DESCRIPCIÓN: Tu primer Toyota Híbrido El nuevo Toyota Yaris Cross redefine el segmento de los SUV compactos en Argentina, combinando diseño moderno, posición de manejo elevada y una propuesta tecnológica pensada para la vida urbana. Con un interior confortable y conectado, sistemas de seguridad avanzados como Toyota Safety Sense y la confiabilidad que distingue a Toyota, se posiciona como una opción ideal para quienes buscan dar un salto de categoría, ofreciendo eficiencia, innovación y una nueva forma de moverse.
+PRODUCTO: Yaris Cross
+DESCRIPCIÓN CORTA:
+  Tu primer Toyota Híbrido
+  El nuevo Toyota Yaris Cross redefine el segmento de los SUV compactos en Argentina, combinando diseño moderno, posición de manejo elevada y una propuesta tecnológica pensada para la vida urbana. Con un interior confortable y conectado, sistemas de seguridad avanzados como Toyota Safety Sense y la confiabilidad que distingue a Toyota, se posiciona como una opción ideal para quienes buscan dar un salto de categoría, ofreciendo eficiencia, innovación y una nueva forma de moverse.
+CONTENIDO DE LA PÁGINA:
+  [H1] Yaris Cross
+  Inicio / 0 KM
+  [H2] Tu primer Toyota Híbrido
+  El nuevo Toyota Yaris Cross redefine el segmento de los SUV compactos en Argentina, combinando diseño moderno, posición de manejo elevada y una propuesta tecnológica pensada para la vida urbana. Con un interior confortable y conectado, sistemas de seguridad avanzados como Toyota Safety Sense y la confiabilidad que distingue a Toyota, se posiciona como una opción ideal para quienes buscan dar un salto de categoría, ofreciendo eficiencia, innovación y una nueva forma de moverse.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (5) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km?prefn1=modelName&prefv1=Yaris+Cross+Hybrid&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/05/26_YARIS_CROSS_SEG_BRANCO_LUNAR_089_007__1.png
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hiace/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/rav4/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): RAV4 - TMSA
+META DESCRIPCIÓN: Nueva RAV4 Híbrida: Más tecnología, más experiencias La nueva RAV4 híbrida no solo tiene un look resistente, también es la RAV4 más rápida gracias a su innovadora ingeniería. El nuevo sistema híbrido auto recargable de Toyota RAV4 está compuesto por dos motores (naftero + eléctrico) que trabajan conjuntamente, otorgando una potencia total de 222 CV para la versión AWD y 218 CV para las versiones 4x2. La batería se regenera automáticamente cuando el vehículo desacelera o frena, sin necesidad de enchufarse a una fuente de energía externa. Cada modelo de la RAV4 Hybrid tiene algo único que la distingue para lograr múltiples versiones con una esencia inconfundible.
+PRODUCTO: RAV4
+DESCRIPCIÓN CORTA:
+  Nueva RAV4 Híbrida: Más tecnología, más experiencias
+  La nueva RAV4 híbrida no solo tiene un look resistente, también es la RAV4 más rápida gracias a su innovadora ingeniería. El nuevo sistema híbrido auto recargable de Toyota RAV4 está compuesto por dos motores (naftero + eléctrico) que trabajan conjuntamente, otorgando una potencia total de 222 CV para la versión AWD y 218 CV para las versiones 4×2. La batería se regenera automáticamente cuando el vehículo desacelera o frena, sin necesidad de enchufarse a una fuente de energía externa.
+  Cada modelo de la RAV4 Hybrid tiene algo único que la distingue para lograr múltiples versiones con una esencia inconfundible.
+CONTENIDO DE LA PÁGINA:
+  [H1] RAV4
+  Inicio / 0 KM
+  [H2] Nueva RAV4 Híbrida: Más tecnología, más experiencias
+  La nueva RAV4 híbrida no solo tiene un look resistente, también es la RAV4 más rápida gracias a su innovadora ingeniería. El nuevo sistema híbrido auto recargable de Toyota RAV4 está compuesto por dos motores (naftero + eléctrico) que trabajan conjuntamente, otorgando una potencia total de 222 CV para la versión AWD y 218 CV para las versiones 4×2. La batería se regenera automáticamente cuando el vehículo desacelera o frena, sin necesidad de enchufarse a una fuente de energía externa. Cada modelo de la RAV4 Hybrid tiene algo único que la distingue para lograr múltiples versiones con una esencia inconfundible.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (12) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km?prefn1=modelName&prefv1=RAV4+HEV&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_rav4.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_4jICbxuv05-1024x576-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_53R9dVaAou-1024x576-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_NbxHFAk1Yg-1024x576-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_OGscAC7klC-1024x576-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_rMEbGatjcW-1024x576-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/rav4_Y8gdnTAhxo.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/land-cruiser-prado/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/c-hr-hibrida/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/c-hr-hibrida/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): C-HR Híbrida - TMSA
+META DESCRIPCIÓN: C-HR Híbrida: El nuevo crossover híbrido de Toyota Nueva C-HR Híbrida: Un crossover compacto que se destaca por su atractivo diseño, tecnología y motorización híbrida auto-recargable. desarrollado sobre la plataforma global GA-C, basada en la filosofía de fabricación TNGA. Su estética vanguardista representa la evolución de las líneas de diseño de Toyota. El nuevo C-HR se presenta en una única versión híbrida auto-recargable compuesta de dos motores, uno naftero de 1.8 litros y otro eléctrico, que trabajan conjuntamente brindando una potencia máxima de 122 CV. Estos dos motores se acoplan a una transmisión automática eCVT, otorgándole un mejor rendimiento, potencia y bajo consumo.
+PRODUCTO: C-HR Híbrida
+DESCRIPCIÓN CORTA:
+  C-HR Híbrida: El nuevo crossover híbrido de Toyota
+  Nueva C-HR Híbrida: Un crossover compacto que se destaca por su atractivo diseño, tecnología y motorización híbrida auto-recargable.
+  desarrollado sobre la plataforma global GA-C, basada en la filosofía de fabricación TNGA. Su estética vanguardista representa la evolución de las líneas de diseño de Toyota. El nuevo C-HR se presenta en una única versión híbrida auto-recargable compuesta de dos motores, uno naftero de 1.8 litros y otro eléctrico, que trabajan conjuntamente brindando una potencia máxima de 122 CV. Estos dos motores se acoplan a una transmisión automática eCVT, otorgándole un mejor rendimiento, potencia y bajo consumo.
+CONTENIDO DE LA PÁGINA:
+  [H1] C-HR Híbrida
+  Inicio / 0 KM
+  [H2] C-HR Híbrida: El nuevo crossover híbrido de Toyota
+  Nueva C-HR Híbrida: Un crossover compacto que se destaca por su atractivo diseño, tecnología y motorización híbrida auto-recargable. desarrollado sobre la plataforma global GA-C, basada en la filosofía de fabricación TNGA. Su estética vanguardista representa la evolución de las líneas de diseño de Toyota. El nuevo C-HR se presenta en una única versión híbrida auto-recargable compuesta de dos motores, uno naftero de 1.8 litros y otro eléctrico, que trabajan conjuntamente brindando una potencia máxima de 122 CV. Estos dos motores se acoplan a una transmisión automática eCVT, otorgándole un mejor rendimiento, potencia y bajo consumo.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (11) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://tms.e.toyota.com.ar/inventory/c-hr
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_chr.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/chr_CHR_W_1909-3005-1024x512-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/chr_CHR_W_1909-3007-4-1024x772-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/chr_CHR_W_1909-3009-v1.-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/chr_CHR_W_1909-3015-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/chr_MOTOR-1024x727-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/rav4/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/sw4/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/land-cruiser-prado/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Land Cruiser Prado - TMSA
+META DESCRIPCIÓN: Toyota Land Cruiser: Equipada para el comfort La familia de vehículos Land Cruiser es la más prestigiosa dentro de los vehículos todo terreno de Toyota. Esta versión de Land Cruiser Prado logra una admirable combinación de lujo y potencia, ideal para quienes buscan sofisticación y tecnología en un vehículo urbano con el empuje y resistencia de uno off-road. El encanto de lo aventurero con la perfección de la elegancia. Eso es la Toyota Land Cruiser Prado.
+PRODUCTO: Land Cruiser Prado
+DESCRIPCIÓN CORTA:
+  Toyota Land Cruiser: Equipada para el comfort
+  La familia de vehículos Land Cruiser es la más prestigiosa dentro de los vehículos todo terreno de Toyota.
+  Esta versión de Land Cruiser Prado logra una admirable combinación de lujo y potencia, ideal para quienes buscan sofisticación y tecnología en un vehículo urbano con el empuje y resistencia de uno off-road.
+  El encanto de lo aventurero con la perfección de la elegancia. Eso es la Toyota Land Cruiser Prado.
+CONTENIDO DE LA PÁGINA:
+  [H1] Land Cruiser Prado
+  Inicio / 0 KM
+  [H2] Toyota Land Cruiser: Equipada para el comfort
+  La familia de vehículos Land Cruiser es la más prestigiosa dentro de los vehículos todo terreno de Toyota. Esta versión de Land Cruiser Prado logra una admirable combinación de lujo y potencia, ideal para quienes buscan sofisticación y tecnología en un vehículo urbano con el empuje y resistencia de uno off-road. El encanto de lo aventurero con la perfección de la elegancia. Eso es la Toyota Land Cruiser Prado.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (12) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km?prefn1=modelName&prefv1=Land+Cruiser+300+HEV&start=0&sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/suv_prado.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_PRAD1707-3019.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_PRAD1707-4031.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_PRAD1707-4042.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_PRAD1707-4053_.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_PRAD1707-4056-ret2-OUT.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/prado_REF-Prado-Interior-MC17-1024x723-1.png
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/hiace/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/rav4/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/hiace/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): Hiace - TMSA
+META DESCRIPCIÓN: La Toyota Hiace llega para redefinir tu forma de trabajar La nueva Toyota Hiace se destaca por 4 atributos principales: Performance, Confort Seguridad y Diseño Funcional. Para esta nueva generación de Hiace, cada componente fue cuidadosamente diseñado con especial foco en los usuarios, elevando los mencionados atributos a un nivel sin precedentes. Encontrala en sus dos versiones: FURGON: Con la que descubrís una nueva forma de trabajar. Su versatilidad te brinda una excelente maniobrabilidad. Cuenta con doble puerta lateral para que la carga y descarga sea mucho más práctica. MINIBUS: Lista para darle a cada pasajero la mayor seguridad y comodidad. Sus puertas laterales eléctricas facilita la entrada y salida. Además suma el paquete de Toyota Safety Sense, para que cada recorrido cuente con la máxima seguridad.
+PRODUCTO: Hiace
+DESCRIPCIÓN CORTA:
+  La Toyota Hiace llega para redefinir tu forma de trabajar
+  La nueva Toyota Hiace se destaca por 4 atributos principales: Performance, Confort Seguridad y Diseño Funcional. Para esta nueva generación de Hiace, cada componente fue cuidadosamente diseñado con especial foco en los usuarios, elevando los mencionados atributos a un nivel sin precedentes.
+  Encontrala en sus dos versiones:
+  FURGON: Con la que descubrís una nueva forma de trabajar. Su versatilidad te brinda una excelente maniobrabilidad. Cuenta con doble puerta lateral para que la carga y descarga sea mucho más práctica.
+  MINIBUS: Lista para darle a cada pasajero la mayor seguridad y comodidad. Sus puertas laterales eléctricas facilita la entrada y salida. Además suma el paquete de Toyota Safety Sense, para que cada recorrido cuente con la máxima seguridad.
+CONTENIDO DE LA PÁGINA:
+  [H1] Hiace
+  Inicio / 0 KM
+  [H2] La Toyota Hiace llega para redefinir tu forma de trabajar
+  La nueva Toyota Hiace se destaca por 4 atributos principales: Performance, Confort Seguridad y Diseño Funcional. Para esta nueva generación de Hiace, cada componente fue cuidadosamente diseñado con especial foco en los usuarios, elevando los mencionados atributos a un nivel sin precedentes.
+  Encontrala en sus dos versiones:
+  FURGON: Con la que descubrís una nueva forma de trabajar. Su versatilidad te brinda una excelente maniobrabilidad. Cuenta con doble puerta lateral para que la carga y descarga sea mucho más práctica.
+  MINIBUS: Lista para darle a cada pasajero la mayor seguridad y comodidad. Sus puertas laterales eléctricas facilita la entrada y salida. Además suma el paquete de Toyota Safety Sense, para que cada recorrido cuente con la máxima seguridad.
+  ¡Cotizá 100% Online!
+  [H3] Completá con tus datos y nos contactaremos con vos
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * name=nombre | tipo=text
+    * name=apellido | tipo=text
+    * name=email | tipo=email
+    * name=telefono | tipo=tel
+    * name=localidad | tipo=text
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (15) ---
+    - Inicio -> https://tmsa.com.ar
+    - 0 KM -> https://tmsa.com.ar/product-category/0-km/
+    - ¡Cotizá 100% Online! -> https://www.etoyota.com.ar/0km/comercial?sz=200&dealer=TMS%7CPOSA
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/nav_hiace.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_airbag-for-passenger-set-e1574461816415.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-2002-L2H2-V3-1024x478-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-3008-V2-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-3024-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-4022-V3-1024x724-1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-4029.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-4030-v2.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-4031-2019-out-01.png
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2022/06/hiace_HIAC1812-4043-V2.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/yaris-cross/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/land-cruiser-prado/
+
+==========================================================================================
+8. CONTENIDO COMPLETO — CATÁLOGO DE USADOS MULTIMARCA (4 FICHAS)
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km - TMSA
+META DESCRIPCIÓN: Marca – FORD Modelo – KA FREESTYLE SE 1.5L MT Año – 2020 Color – Blanco Kilometraje – 55.300 Ubicación -- Posadas
+PRODUCTO: FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km
+PRECIO: $ 20,000,000.00 Precio Sin Impuestos Nacionales: $ 16,528,925.62
+DESCRIPCIÓN CORTA:
+  Marca – FORD
+  Modelo – KA FREESTYLE SE 1.5L MT
+  Año – 2020
+  Color – Blanco
+  Kilometraje – 55.300
+  Ubicación — Posadas
+CONTENIDO DE LA PÁGINA:
+  Inicio / Usados Multimarca
+  [H1] FORD KA FREESTYLE SE 1.5L MT | Año: 2020 | 55.300 km
+  $ 20,000,000.00
+  Precio Sin Impuestos Nacionales: $ 16,528,925.62
+  Marca – FORD Modelo – KA FREESTYLE SE 1.5L MT Año – 2020 Color – Blanco Kilometraje – 55.300 Ubicación — Posadas
+  info@tmsa.com.ar
+  [H3] Contactanos sobre este vehículo
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Teléfono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (17) ---
+    - Inicio -> https://tmsa.com.ar
+    - Usados Multimarca -> https://tmsa.com.ar/product-category/usados-multimarca/
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153709.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153716.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153721.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153733.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153746.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153754.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153802.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153814.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153823.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153834.webp
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/09/20260904_153845.webp
+    - (sin texto / ícono) -> https://www.facebook.com/TMs.a.Concesionario/
+    - (sin texto / ícono) -> https://www.instagram.com/toyota.misiones/
+    - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km - TMSA
+META DESCRIPCIÓN: Marca – PEUGEOT Modelo – 208 ACTIVE 1.6L Año – 2020 Color – Plata Kilometraje – 40.000 Tipo Combustible – NAFTA Ubicación -TM Posadas
+PRODUCTO: PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km
+PRECIO: $ 17,000,000.00 El precio original era: $17,000,000.00. $ 15,800,000.00 El precio actual es: $15,800,000.00. Precio Sin Impuestos Nacionales: $ 13,057,851.24
+DESCRIPCIÓN CORTA:
+  Marca – PEUGEOT
+  Modelo – 208 ACTIVE 1.6L
+  Año – 2020
+  Color – Plata
+  Kilometraje – 40.000
+  Tipo Combustible – NAFTA
+  Ubicación -TM Posadas
+CONTENIDO DE LA PÁGINA:
+  Inicio / Usados Multimarca
+  [H1] PEUGEOT 208 ACTIVE 1.6L | 2020 | 95.000 km
+  Oferta
+  $ 17,000,000.00 El precio original era: $17,000,000.00. $ 15,800,000.00 El precio actual es: $15,800,000.00.
+  Precio Sin Impuestos Nacionales: $ 13,057,851.24
+  Marca – PEUGEOT Modelo – 208 ACTIVE 1.6L Año – 2020 Color – Plata Kilometraje – 40.000 Tipo Combustible – NAFTA Ubicación -TM Posadas
+  info@tmsa.com.ar
+  [H3] Contactanos sobre este vehículo
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Teléfono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (11) ---
+    - Inicio -> https://tmsa.com.ar
+    - Usados Multimarca -> https://tmsa.com.ar/product-category/usados-multimarca/
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/wordpress_opt_1.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/wordpress_opt_4.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/wordpress_opt_3.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/wordpress_opt_2.jpg
+    - (sin texto / ícono) -> https://www.facebook.com/TMs.a.Concesionario/
+    - (sin texto / ícono) -> https://www.instagram.com/toyota.misiones/
+    - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/renault-duster-ph2-privilege-2-0-4x4-2016-152-300-km/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km - TMSA
+META DESCRIPCIÓN: Marca – RENAULT Modelo – DUSTER PH2 PRIVILEGE 2.0 4X4 Año – 2016 Color – Gris Plata Kilometraje – 152.300 Ubicación -TM Posadas
+PRODUCTO: RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km
+PRECIO: $ 19,800,000.00 El precio original era: $19,800,000.00. $ 18,900,000.00 El precio actual es: $18,900,000.00. Precio Sin Impuestos Nacionales: $ 15,619,834.71
+DESCRIPCIÓN CORTA:
+  Marca – RENAULT
+  Modelo – DUSTER PH2 PRIVILEGE 2.0 4X4
+  Año – 2016
+  Color – Gris Plata
+  Kilometraje – 152.300
+  Ubicación -TM Posadas
+CONTENIDO DE LA PÁGINA:
+  Inicio / Usados Multimarca
+  [H1] RENAULT DUSTER PH2 PRIVILEGE 2.0 4X4 | 2016 | 152.300 km
+  Oferta
+  $ 19,800,000.00 El precio original era: $19,800,000.00. $ 18,900,000.00 El precio actual es: $18,900,000.00.
+  Precio Sin Impuestos Nacionales: $ 15,619,834.71
+  Marca – RENAULT Modelo – DUSTER PH2 PRIVILEGE 2.0 4X4 Año – 2016 Color – Gris Plata Kilometraje – 152.300 Ubicación -TM Posadas
+  info@tmsa.com.ar
+  [H3] Contactanos sobre este vehículo
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Teléfono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (11) ---
+    - Inicio -> https://tmsa.com.ar
+    - Usados Multimarca -> https://tmsa.com.ar/product-category/usados-multimarca/
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/Renault_Duster_TM_Usado_Seleccionado_Optimizada.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-25-at-16.45.36-1-e1776800067737.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-25-at-16.45.35.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-25-at-16.45.37-1.jpeg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-25-at-16.45.35-1.jpeg
+    - (sin texto / ícono) -> https://www.facebook.com/TMs.a.Concesionario/
+    - (sin texto / ícono) -> https://www.instagram.com/toyota.misiones/
+    - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+
+------------------------------------------------------------------------------------------
+URL: https://tmsa.com.ar/product/renault-nuevo-sandero-rs-2018-93-800-km/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): RENAULT NUEVO SANDERO RS | 2018 | 93.800 km - TMSA
+META DESCRIPCIÓN: Marca – TOYOTA Modelo – NUEVO SANDERO RS Año – 2018 Color – Gris Plata Kilometraje – 93.800 km Ubicación -- POSADAS
+PRODUCTO: RENAULT NUEVO SANDERO RS | 2018 | 93.800 km
+PRECIO: $ 19,100,000.00 Precio Sin Impuestos Nacionales: $ 15,785,123.97
+DESCRIPCIÓN CORTA:
+  Marca – TOYOTA
+  Modelo – NUEVO SANDERO RS
+  Año – 2018
+  Color – Gris Plata
+  Kilometraje – 93.800 km
+  Ubicación — POSADAS
+CONTENIDO DE LA PÁGINA:
+  Inicio / Usados Multimarca
+  [H1] RENAULT NUEVO SANDERO RS | 2018 | 93.800 km
+  $ 19,100,000.00
+  Precio Sin Impuestos Nacionales: $ 15,785,123.97
+  Marca – TOYOTA Modelo – NUEVO SANDERO RS Año – 2018 Color – Gris Plata Kilometraje – 93.800 km Ubicación — POSADAS
+  info@tmsa.com.ar
+  [H3] Contactanos sobre este vehículo
+  --- FORMULARIOS DETECTADOS (1) ---
+  Formulario #1 (class: wpcf7-form init):
+    * Etiqueta: "Nombre" | name=nombre | tipo=text
+    * Etiqueta: "Apellido" | name=apellido | tipo=text
+    * Etiqueta: "Correo electrónico" | name=email | tipo=email
+    * Etiqueta: "Teléfono" | name=telefono | tipo=text
+    * Etiqueta: "Localidad" | name=localidad | tipo=text
+    * Etiqueta: "Consulta o mensaje (opcional)" | name=mensaje | tipo=textarea
+    * tipo=submit | texto/valor="Enviar"
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (16) ---
+    - Inicio -> https://tmsa.com.ar
+    - Usados Multimarca -> https://tmsa.com.ar/product-category/usados-multimarca/
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090340_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090355_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090418_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090427_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090448_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/Sport-atras_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/20260429_090516_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/Ac789zt_premium.jpg
+    - (sin texto / ícono) -> https://tmsa.com.ar/2022/wp-content/uploads/2026/04/Sport-tablero_premium.jpg
+    - (sin texto / ícono) -> https://www.facebook.com/TMs.a.Concesionario/
+    - (sin texto / ícono) -> https://www.instagram.com/toyota.misiones/
+    - info@tmsa.com.ar -> mailto:info@tmsa.com.ar
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/ford-ka-freestyle-se-1-5l-mt-ano-2020-55-300-km/
+    - (sin texto / ícono) -> https://tmsa.com.ar/product/peugeot-208-active-1-6l-2020-95-000-km/
+
+==========================================================================================
+9. SUBDOMINIO TIENDA ONLINE — E-STORE TMSA (https://estore.tmsa.com.ar/)
+==========================================================================================
+------------------------------------------------------------------------------------------
+URL: https://estore.tmsa.com.ar/
+ESTADO HTTP: 200
+TÍTULO SEO (<title>): E-store TMSA - TMSA E-Store
+CONTENIDO DE LA PÁGINA:
+  [H3] Promociones del mes
+  Añadir a la lista de deseos
+  Toyota Collection
+  KIT MATERO GR
+  Precio Final: $ 215,450 Hasta 12 cuotas sin interés de $ 17,954.17 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 178,058
+  Añadir al carrito
+  Añadir a la lista de deseos
+  Toyota Collection
+  TAZA WEC
+  Precio Final: $ 28,600 Hasta 12 cuotas sin interés de $ 2,383.33 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 23,636
+  Añadir al carrito
+  Añadir a la lista de deseos
+  Toyota Collection
+  Campera Anorak rompevientos
+  Precio Final: $ 252,222 Hasta 12 cuotas sin interés de $ 21,018.46 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 208,448
+  Añadir al carrito
+  Añadir a la lista de deseos
+  Toyota Collection
+  VASO TERMICO
+  Precio Final: $ 75,093 Hasta 12 cuotas sin interés de $ 6,257.72 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 62,060
+  Añadir al carrito
+  Añadir a la lista de deseos
+  Toyota Collection
+  BUZO BLANCO GR
+  Precio Final: $ 137,146 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 113,343
+  Seleccionar opciones
+  Este producto tiene múltiples variantes. Las opciones se pueden elegir en la página de producto
+  Añadir a la lista de deseos
+  Toyota Collection
+  MATE CON BOMBILLA Y YERBERO
+  Precio Final: $ 83,000 Hasta 12 cuotas sin interés de $ 6,916.67 Cuotas sin interés + 20% de reintegro con Ahora Misiones abonando en sucursal lunes, martes y miércoles. Cuotas simples: 1 o 3 cuotas sin interés abonando en sucursal. Ver en términos y condiciones los topes de reintegro y los limites financiables. Términos y Condiciones Precio Sin Impuestos Nacionales: $ 68,595
+  Añadir al carrito
+  --- ENLACES, BOTONES Y DOCUMENTOS EN ESTA PÁGINA (30) ---
+    - (sin texto / ícono) -> https://estore.tmsa.com.ar/cat/repuestos
+    - (sin texto / ícono) -> https://estore.tmsa.com.ar/cat/accesorios
+    - (sin texto / ícono) -> https://estore.tmsa.com.ar/cat/toyota-collection
+    - (sin texto / ícono) -> https://estore.tmsa.com.ar/cat/novedades
+    - (sin texto / ícono) -> https://estore.tmsa.com.ar/cat/neumaticos
+    - [Imagen: KIT MATERO GR] -> https://estore.tmsa.com.ar/producto/kit-matero-gr/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=9288&_wpnonce=96bdd355a6
+    - KIT MATERO GR -> https://estore.tmsa.com.ar/producto/kit-matero-gr/
+    - Términos y Condiciones -> https://estore.tmsa.com.ar/promociones-beneficios
+    - Añadir al carrito -> https://estore.tmsa.com.ar/producto/kit-matero-gr/?add-to-cart=9288&quantity=1
+    - [Imagen: TAZA WEC] -> https://estore.tmsa.com.ar/producto/taza-wec/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=9281&_wpnonce=96bdd355a6
+    - TAZA WEC -> https://estore.tmsa.com.ar/producto/taza-wec/
+    - Añadir al carrito -> https://estore.tmsa.com.ar/producto/taza-wec/?add-to-cart=9281&quantity=1
+    - [Imagen: Campera Anorak rompevientos] -> https://estore.tmsa.com.ar/producto/campera-anorak-rompevientos/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=9240&_wpnonce=96bdd355a6
+    - Campera Anorak rompevientos -> https://estore.tmsa.com.ar/producto/campera-anorak-rompevientos/
+    - Añadir al carrito -> https://estore.tmsa.com.ar/producto/campera-anorak-rompevientos/?add-to-cart=9240&quantity=1
+    - [Imagen: VASO TERMICO] -> https://estore.tmsa.com.ar/producto/vaso-termico/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=9143&_wpnonce=96bdd355a6
+    - VASO TERMICO -> https://estore.tmsa.com.ar/producto/vaso-termico/
+    - Añadir al carrito -> https://estore.tmsa.com.ar/producto/vaso-termico/?add-to-cart=9143&quantity=1
+    - [Imagen: BUZO BLANCO GR] -> https://estore.tmsa.com.ar/producto/buzo-blanco-gr/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=9079&_wpnonce=96bdd355a6
+    - BUZO BLANCO GR -> https://estore.tmsa.com.ar/producto/buzo-blanco-gr/
+    - Seleccionar opciones -> https://estore.tmsa.com.ar/producto/buzo-blanco-gr/
+    - [Imagen: MATE CON BOMBILLA Y YERBERO] -> https://estore.tmsa.com.ar/producto/mate-con-bombilla-y-yerbero/
+    - Añadir a la lista de deseos -> https://estore.tmsa.com.ar/?add_to_wishlist=8818&_wpnonce=96bdd355a6
+    - MATE CON BOMBILLA Y YERBERO -> https://estore.tmsa.com.ar/producto/mate-con-bombilla-y-yerbero/
+    - Añadir al carrito -> https://estore.tmsa.com.ar/producto/mate-con-bombilla-y-yerbero/?add-to-cart=8818&quantity=1

@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+public/images/Hilux Cabina Doble 2027.html
+public/images/Hilux Cabina Doble 2027_files/

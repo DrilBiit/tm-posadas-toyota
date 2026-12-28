@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --tm-dark: #0b0c0e;
+  --tm-red: #eb0a1e;
+  --tm-light: #f5f6f8;
+  --tm-glass-bg: rgba(11, 12, 14, 0.7);
+  --tm-glass-border: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  html,
+  body {
+    background-color: var(--tm-dark);
+    color: var(--tm-light);
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Native modal dialog scroll containment (no html/body overflow lock) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* High-contrast accessible focus ring */
+:where(a:any-link, button, [tabindex]):focus-visible {
+  outline: 2px solid #eb0a1e;
+  outline-offset: 3px;
+}
+
+/* Deep automotive obsidian glassmorphism */
+.tm-glass {
+  background-color: rgba(11, 12, 14, 0.72);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Horizontal scroll strip without scrollbars */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Enlarge touch targets slightly on coarse pointers */
+@media (pointer: coarse) {
+  .tm-touch-target {
+    min-inline-size: 40px;
+    min-block-size: 40px;
+  }
+}
